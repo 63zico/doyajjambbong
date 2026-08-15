@@ -42,8 +42,429 @@ const chineseFoodNearMeDate = "2026-07-29";
 const lateNightWhatToEatVietnameseDate = "2026-07-29";
 const spicyNoodleClusterDate = "2026-07-29";
 const chineseJajangmyeonChamponDate = "2026-08-06";
+const karaokeAfterHangoverFoodDate = "2026-08-15";
 
 export const blogPosts: BlogPost[] = [
+  {
+    locale: "ko",
+    slug: "ho-chi-minh-karaoke-after-hangover-jjambbong-district-1",
+    title: "호치민 가라오케 이후 가기 좋은 해장집: 1군 도야짬뽕 야식 가이드",
+    description:
+      "호치민 가라오케 후 해장, 야식, 뜨거운 국물, 짬뽕을 찾는 분들을 위한 1군 해장 맛집 가이드. 도야짬뽕은 새벽 03:30까지 운영하며 짬뽕, 짜장면, 탕수육을 제공합니다.",
+    eyebrow: "호치민 가라오케 후 해장",
+    date: karaokeAfterHangoverFoodDate,
+    readTime: "5분",
+    image: "/images/store/doya-district-1-neon-night.png",
+    imageAlt: "호치민 가라오케 후 해장하기 좋은 도야짬뽕 1군 야식 매장",
+    gallery: [
+      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "호치민 가라오케 후 먹기 좋은 해물짬뽕" },
+      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "가라오케 후 맵지 않게 먹기 좋은 도야 짜장면" },
+      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "호치민 1군 야식으로 나눠 먹기 좋은 탕수육" },
+      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "호치민 1군 도야짬뽕 외관" }
+    ],
+    alternateGroup: "karaoke-after-hangover-food",
+    keywords: [
+      "호치민 가라오케",
+      "호치민 가라오케 후",
+      "호치민 가라오케 해장",
+      "호치민 해장 맛집",
+      "호치민 1군 야식",
+      "호치민 짬뽕",
+      "부이비엔 해장",
+      "호치민 새벽 식당",
+      "호치민 한식당",
+      "도야짬뽕"
+    ],
+    intro:
+      "호치민에서 가라오케, 술자리, 늦은 모임 이후에는 결국 따뜻한 국물이나 든든한 야식이 생각납니다. 1군 중심에 있는 도야짬뽕은 짬뽕, 짜장면, 탕수육, 군만두처럼 함께 먹기 좋은 한국식 중화요리를 제공해 가라오케 이후 해장집이나 야식집을 찾는 손님에게 잘 맞습니다.",
+    sections: [
+      {
+        heading: "1. 가라오케 이후에는 뜨거운 국물이 먼저 생각납니다",
+        body:
+          "늦은 시간까지 노래하고 이동하다 보면 자극적인 안주보다 따뜻한 국물이 편하게 느껴질 때가 많습니다. 도야짬뽕의 짬뽕은 빨간 국물, 면, 채소, 고기와 해산물 풍미가 있어 해장 메뉴를 찾는 검색 의도와 잘 맞습니다."
+      },
+      {
+        heading: "2. 매운 메뉴와 안 매운 메뉴를 같이 고를 수 있습니다",
+        body:
+          "일행 모두가 같은 매운맛을 원하는 것은 아닙니다. 매운 국물이 필요하면 도야짬뽕이나 해물짬뽕, 맵지 않은 메뉴가 필요하면 짜장면, 볶음밥, 탕수육, 군만두를 함께 주문할 수 있습니다."
+      },
+      {
+        heading: "3. 1군 중심 위치라 이동이 쉽습니다",
+        body:
+          "도야짬뽕은 77i Bùi Thị Xuân, District 1에 있어 부이비엔, 팜응우라오, 벤탄시장, 1군 호텔가에서 접근하기 좋습니다. 호치민 가라오케 후 식당, 호치민 1군 야식, 부이비엔 근처 해장 검색과 연결하기 좋은 위치입니다."
+      },
+      {
+        heading: "4. 새벽까지 운영하는 늦은 식사 선택지",
+        body:
+          "사이트 최신 매장 정보 기준 도야짬뽕은 10:30부터 새벽 03:30까지 운영합니다. 늦은 시간 방문 전에는 전화 또는 Zalo 084 337 7788로 좌석과 주문 가능 여부를 확인하면 더 편합니다."
+      },
+      {
+        heading: "5. 포장과 배달 문의도 가능합니다",
+        body:
+          "밖에 더 이동하기 싫다면 전화 또는 Zalo로 포장과 배달을 문의할 수 있습니다. 매장 반경 약 5km 이내 무료 배달 가능 여부는 시간, 위치, 주문 상황에 따라 확인이 필요합니다."
+      }
+    ],
+    faq: [
+      {
+        question: "호치민 가라오케 후 해장하기 좋은 메뉴는 무엇인가요?",
+        answer:
+          "뜨거운 국물을 원하면 짬뽕이나 해물짬뽕이 잘 맞고, 맵지 않은 메뉴가 필요하면 짜장면, 볶음밥, 탕수육, 군만두를 고를 수 있습니다."
+      },
+      {
+        question: "도야짬뽕은 몇 시까지 하나요?",
+        answer:
+          "사이트 최신 정보 기준 10:30부터 새벽 03:30까지 운영합니다. 늦은 시간에는 전화 또는 Zalo 084 337 7788로 확인하는 것이 좋습니다."
+      },
+      {
+        question: "부이비엔이나 1군 호텔가에서 가까운가요?",
+        answer:
+          "네. 도야짬뽕은 77i Bùi Thị Xuân, District 1에 있어 부이비엔, 팜응우라오, 벤탄시장, 1군 호텔가에서 이동하기 좋습니다."
+      },
+      {
+        question: "가라오케 후 배달도 가능한가요?",
+        answer:
+          "전화 또는 Zalo 084 337 7788로 포장과 배달을 문의할 수 있습니다. 약 5km 이내 무료 배달 가능 여부는 상황에 따라 확인됩니다."
+      }
+    ],
+    cta:
+      "호치민 가라오케 이후 해장 짬뽕이나 야식이 필요하다면 도야짬뽕 1군 매장으로 오시거나 전화/Zalo 084 337 7788로 문의하세요."
+  },
+  {
+    locale: "vi",
+    slug: "sau-karaoke-o-ho-chi-minh-an-gi-mi-cay-doya",
+    title: "Sau karaoke ở Hồ Chí Minh ăn gì? Mì cay, món nóng và giải rượu tại DOYA",
+    description:
+      "Tìm quán ăn sau karaoke ở Hồ Chí Minh, ăn khuya Quận 1, món nóng sau khi uống hoặc mì cay Hàn Quốc? DOYA JJAMBBONG gần Bùi Viện phục vụ jjambbong, mì tương đen, tangsuyuk và giao hàng.",
+    eyebrow: "Sau karaoke ăn gì",
+    date: karaokeAfterHangoverFoodDate,
+    readTime: "5 phút",
+    image: "/images/store/doya-district-1-neon-night.png",
+    imageAlt: "Sau karaoke ở Hồ Chí Minh ăn mì cay Hàn Quốc tại DOYA JJAMBBONG Quận 1",
+    gallery: [
+      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "Mì cay Hàn Quốc nóng sau karaoke ở Quận 1" },
+      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "Mì tương đen không cay cho bữa khuya sau karaoke" },
+      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "Tangsuyuk món chia sẻ sau karaoke ở Hồ Chí Minh" },
+      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "DOYA JJAMBBONG 77i Bùi Thị Xuân Quận 1" }
+    ],
+    alternateGroup: "karaoke-after-hangover-food",
+    keywords: [
+      "karaoke Hồ Chí Minh",
+      "sau karaoke ăn gì",
+      "ăn sau karaoke Quận 1",
+      "ăn khuya sau karaoke",
+      "món giải rượu Hàn Quốc",
+      "mì cay Hàn Quốc Quận 1",
+      "ăn khuya Quận 1",
+      "quán ăn khuya gần Bùi Viện",
+      "món nóng sau khi uống",
+      "DOYA JJAMBBONG"
+    ],
+    intro:
+      "Sau karaoke hoặc một buổi tối đi chơi ở Quận 1, nhiều người muốn tìm món nóng, dễ ăn và đủ no. DOYA JJAMBBONG tại 77i Bùi Thị Xuân phục vụ món Hàn-Trung như mì cay jjambbong, mì tương đen, tangsuyuk và mandu, phù hợp cho khách tìm quán ăn sau karaoke, ăn khuya hoặc món nóng sau khi uống.",
+    sections: [
+      {
+        heading: "1. Mì cay nóng hợp sau karaoke",
+        body:
+          "Jjambbong là món mì cay Hàn Quốc có nước dùng đỏ, rau, mì và vị hải sản. Món này phù hợp khi bạn muốn một bữa nóng, no và rõ vị sau khi hát karaoke hoặc đi chơi khuya."
+      },
+      {
+        heading: "2. Có lựa chọn không cay cho cả nhóm",
+        body:
+          "Nếu trong nhóm có người không ăn cay, mì tương đen jajangmyeon, cơm chiên, mandu hoặc tangsuyuk là lựa chọn dễ gọi hơn. Một bàn có thể gọi cả món cay và không cay để chia sẻ."
+      },
+      {
+        heading: "3. Gần Bùi Viện, Phạm Ngũ Lão và Bến Thành",
+        body:
+          "Vị trí Quận 1 giúp DOYA phù hợp với các tìm kiếm như ăn sau karaoke Quận 1, ăn khuya gần Bùi Viện, món Hàn gần Bến Thành hoặc quán ăn khuya Hồ Chí Minh."
+      },
+      {
+        heading: "4. Mở đến 03:30",
+        body:
+          "Theo thông tin mới nhất trên website, DOYA mở từ 10:30 đến 03:30. Nếu đến muộn, bạn nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận bàn và món còn phục vụ."
+      },
+      {
+        heading: "5. Có thể hỏi takeaway và giao hàng",
+        body:
+          "Nếu không muốn di chuyển thêm sau karaoke, bạn có thể gọi hoặc nhắn Zalo để hỏi takeaway và giao hàng. Giao miễn phí trong bán kính khoảng 5km có thể áp dụng tùy thời điểm, vị trí và đơn hàng."
+      }
+    ],
+    faq: [
+      {
+        question: "Sau karaoke ở Quận 1 nên ăn gì?",
+        answer:
+          "Bạn có thể chọn mì cay Hàn Quốc jjambbong, mì tương đen, tangsuyuk, mandu hoặc cơm chiên nếu muốn món nóng và no bụng."
+      },
+      {
+        question: "DOYA mở đến mấy giờ?",
+        answer:
+          "Theo thông tin trên website, DOYA mở từ 10:30 đến 03:30. Nên gọi hoặc nhắn Zalo 084 337 7788 khi đến muộn."
+      },
+      {
+        question: "DOYA có gần Bùi Viện không?",
+        answer:
+          "DOYA ở 77i Bùi Thị Xuân, Quận 1, thuận tiện từ Bùi Viện, Phạm Ngũ Lão, Bến Thành và khu khách sạn trung tâm."
+      },
+      {
+        question: "Có giao hàng sau karaoke không?",
+        answer:
+          "Bạn có thể gọi hoặc nhắn Zalo 084 337 7788 để hỏi takeaway và giao hàng trong bán kính khoảng 5km nếu phù hợp."
+      }
+    ],
+    cta:
+      "Sau karaoke chưa biết ăn gì ở Quận 1? Ghé DOYA JJAMBBONG hoặc gọi/Zalo 084 337 7788 để hỏi mì cay, món nóng, takeaway và giao hàng."
+  },
+  {
+    locale: "en",
+    slug: "after-karaoke-ho-chi-minh-hangover-food-district-1",
+    title: "After karaoke in Ho Chi Minh City: late-night Korean hangover food in District 1",
+    description:
+      "Looking for food after karaoke in Ho Chi Minh City? DOYA JJAMBBONG in District 1 serves Korean spicy noodles, jjambbong, jajangmyeon, tangsuyuk, takeaway, and delivery questions near Bui Vien and Ben Thanh.",
+    eyebrow: "After karaoke food",
+    date: karaokeAfterHangoverFoodDate,
+    readTime: "5 min",
+    image: "/images/store/doya-district-1-neon-night.png",
+    imageAlt: "After karaoke in Ho Chi Minh City late night Korean hangover food at DOYA JJAMBBONG",
+    gallery: [
+      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "Korean spicy seafood noodles after karaoke in District 1" },
+      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "Jajangmyeon Korean black bean noodles for late night food" },
+      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "Tangsuyuk Korean sweet and sour pork for groups after karaoke" },
+      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "DOYA JJAMBBONG District 1 storefront near Bui Vien" }
+    ],
+    alternateGroup: "karaoke-after-hangover-food",
+    keywords: [
+      "karaoke Ho Chi Minh",
+      "after karaoke food Ho Chi Minh",
+      "food after karaoke District 1",
+      "late night food Ho Chi Minh",
+      "Korean hangover food",
+      "Korean hangover soup Ho Chi Minh",
+      "spicy noodles after drinking",
+      "Korean food near Bui Vien",
+      "District 1 late night restaurant",
+      "DOYA JJAMBBONG"
+    ],
+    intro:
+      "After karaoke, drinks, or a late night around District 1, many guests want something hot, filling, and easy to share. DOYA JJAMBBONG at 77i Bui Thi Xuan serves Korean-Chinese comfort food such as jjambbong, jajangmyeon, tangsuyuk, and fried mandu, making it a practical stop for after-karaoke food, Korean hangover soup, and late-night noodles near Bui Vien, Pham Ngu Lao, and Ben Thanh.",
+    sections: [
+      {
+        heading: "1. Hot noodle soup after a long night",
+        body:
+          "Jjambbong is a Korean-Chinese spicy noodle soup with red broth, noodles, vegetables, and seafood flavor. It fits searches for Korean hangover soup, spicy noodles after drinking, and late-night food after karaoke."
+      },
+      {
+        heading: "2. Non-spicy options for mixed groups",
+        body:
+          "Not everyone wants spicy soup late at night. Jajangmyeon, fried rice, tangsuyuk, and mandu are useful options when one person wants spicy noodles and another wants something milder."
+      },
+      {
+        heading: "3. Convenient from District 1 nightlife areas",
+        body:
+          "DOYA is in District 1, convenient from Bui Vien, Pham Ngu Lao, Ben Thanh Market, and central hotels. That makes it relevant for after karaoke food Ho Chi Minh, late-night Korean food, and Korean food near Bui Vien searches."
+      },
+      {
+        heading: "4. Open until 03:30",
+        body:
+          "Based on the latest site information, DOYA is open from 10:30 to 03:30. If you plan to arrive late, call or message Zalo 084 337 7788 to confirm seats and menu availability."
+      },
+      {
+        heading: "5. Takeaway and delivery questions",
+        body:
+          "If you would rather eat at your hotel, call or message Zalo to ask about takeaway and delivery. Free delivery may be available within about 5 km depending on time, location, and order conditions."
+      }
+    ],
+    faq: [
+      {
+        question: "What should I eat after karaoke in Ho Chi Minh City?",
+        answer:
+          "A hot bowl of jjambbong is a good fit if you want spicy noodle soup. Jajangmyeon, fried rice, tangsuyuk, and mandu are useful non-spicy or sharing options."
+      },
+      {
+        question: "Where is DOYA JJAMBBONG?",
+        answer:
+          "DOYA is at 77i Bui Thi Xuan, District 1, Ho Chi Minh City, near Bui Vien, Pham Ngu Lao, Ben Thanh Market, and central hotels."
+      },
+      {
+        question: "Is DOYA open late?",
+        answer:
+          "The latest site information says DOYA is open from 10:30 to 03:30. Call or message Zalo 084 337 7788 before a very late visit."
+      },
+      {
+        question: "Can I order delivery after karaoke?",
+        answer:
+          "Call or message Zalo 084 337 7788 to ask about takeaway or free delivery within about 5 km of the restaurant."
+      }
+    ],
+    cta:
+      "Looking for food after karaoke in Ho Chi Minh City? Visit DOYA JJAMBBONG in District 1 or call/Zalo 084 337 7788 for takeaway and delivery questions."
+  },
+  {
+    locale: "zh",
+    slug: "hu-zhi-ming-kalaok-after-hangover-food-doya-jjambbong",
+    title: "胡志明市KTV/卡拉OK后吃什么？第1郡 DOYA 韩式醒酒辣海鲜面",
+    description:
+      "胡志明市KTV后、卡拉OK后、唱歌后想吃夜宵或醒酒热汤？DOYA JJAMBBONG 位于第1郡，提供韩式辣海鲜面、炸酱面、糖醋肉和外带配送咨询。",
+    eyebrow: "KTV后夜宵",
+    date: karaokeAfterHangoverFoodDate,
+    readTime: "5分钟",
+    image: "/images/store/doya-district-1-neon-night.png",
+    imageAlt: "胡志明市KTV卡拉OK后夜宵 DOYA JJAMBBONG 韩式辣海鲜面",
+    gallery: [
+      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "KTV后适合吃的韩式辣海鲜面 jjambbong" },
+      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "卡拉OK后不辣选择韩式炸酱面" },
+      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "唱歌后朋友聚餐适合分享的糖醋肉" },
+      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "胡志明市第1郡 DOYA JJAMBBONG 店面" }
+    ],
+    alternateGroup: "karaoke-after-hangover-food",
+    keywords: [
+      "胡志明市KTV",
+      "胡志明卡拉OK",
+      "胡志明KTV后吃什么",
+      "卡拉OK后夜宵",
+      "唱歌后吃什么",
+      "胡志明醒酒汤",
+      "胡志明韩国夜宵",
+      "第1郡夜宵",
+      "韩式辣海鲜面胡志明",
+      "DOYA JJAMBBONG"
+    ],
+    intro:
+      "在胡志明市唱K、KTV或卡拉OK之后，很多人会想找热汤、辣面或可以一起分享的夜宵。DOYA JJAMBBONG 位于 77i Bùi Thị Xuân, District 1，提供韩式辣海鲜面 jjambbong、韩式炸酱面、糖醋肉和煎饺，适合第1郡唱歌后找夜宵或醒酒热汤的客人。",
+    sections: [
+      {
+        heading: "1. KTV后适合热汤和辣面",
+        body:
+          "唱歌和聚会后，热汤面比普通小吃更容易让人有一顿完整晚餐的感觉。DOYA 的 jjambbong 是红汤辣海鲜面，适合搜索胡志明醒酒汤、韩国夜宵或卡拉OK后吃什么的客人。"
+      },
+      {
+        heading: "2. 不吃辣也可以点炸酱面",
+        body:
+          "如果同行有人不吃辣，可以选择韩式炸酱面、炒饭、糖醋肉或煎饺。这样一桌可以同时有辣汤面和不辣主食，比较适合多人聚餐。"
+      },
+      {
+        heading: "3. 靠近第1郡夜生活和酒店区",
+        body:
+          "DOYA 位于第1郡，方便从 Bui Vien、Pham Ngu Lao、Ben Thanh 和市中心酒店前往。对于胡志明KTV后吃什么、第1郡夜宵、胡志明韩国夜宵等搜索词，位置和菜单都很直接。"
+      },
+      {
+        heading: "4. 营业到凌晨03:30",
+        body:
+          "根据网站最新信息，DOYA 营业时间为 10:30 到凌晨 03:30。很晚到店前，建议通过电话或 Zalo 084 337 7788 确认座位和菜单。"
+      },
+      {
+        heading: "5. 可咨询外带和配送",
+        body:
+          "如果唱歌后不想继续移动，可以电话或 Zalo 咨询外带和配送。约5km范围内可询问免费配送条件，具体以当天情况为准。"
+      }
+    ],
+    faq: [
+      {
+        question: "胡志明市KTV后吃什么比较合适？",
+        answer:
+          "如果想吃热汤，可以选择韩式辣海鲜面 jjambbong；如果不想吃辣，可以点韩式炸酱面、炒饭、糖醋肉或煎饺。"
+      },
+      {
+        question: "DOYA 在哪里？",
+        answer:
+          "DOYA 位于 77i Bùi Thị Xuân, District 1, Ho Chi Minh City，靠近 Bui Vien、Pham Ngu Lao、Ben Thanh 和第1郡酒店区。"
+      },
+      {
+        question: "DOYA 营业到几点？",
+        answer:
+          "网站最新信息显示营业时间为 10:30 到凌晨 03:30。晚到建议先电话或 Zalo 084 337 7788 确认。"
+      },
+      {
+        question: "KTV后可以叫外卖吗？",
+        answer:
+          "可以通过电话或 Zalo 084 337 7788 咨询外带和约5km范围内的配送条件。"
+      }
+    ],
+    cta:
+      "胡志明市KTV或卡拉OK后想吃韩式辣海鲜面、炸酱面或夜宵？欢迎到 DOYA JJAMBBONG 第1郡，或电话/Zalo 084 337 7788 咨询。"
+  },
+  {
+    locale: "ja",
+    slug: "ho-chi-minh-karaoke-after-hangover-food-doya-jjambbong",
+    title: "ホーチミンでカラオケ後に行きたい夜食・締めの韓国チャンポン",
+    description:
+      "ホーチミンでカラオケ後の夜食、締めの辛い麺、韓国料理、二日酔い向けの温かいスープを探す方へ。1区 DOYA JJAMBBONG はチャンポン、ジャージャー麺、タンスユクを提供します。",
+    eyebrow: "カラオケ後の夜食",
+    date: karaokeAfterHangoverFoodDate,
+    readTime: "5分",
+    image: "/images/store/doya-district-1-neon-night.png",
+    imageAlt: "ホーチミン カラオケ後 夜食 DOYA JJAMBBONG 韓国チャンポン",
+    gallery: [
+      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "ホーチミンでカラオケ後に食べたい韓国式チャンポン" },
+      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "辛くない夜食に向く韓国式ジャージャー麺" },
+      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "カラオケ後にシェアしやすいタンスユク" },
+      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "ホーチミン1区 DOYA JJAMBBONG 店舗" }
+    ],
+    alternateGroup: "karaoke-after-hangover-food",
+    keywords: [
+      "ホーチミン カラオケ",
+      "ホーチミン カラオケ後",
+      "ホーチミン 夜食",
+      "ホーチミン 締め 韓国料理",
+      "ホーチミン チャンポン",
+      "韓国チャンポン ホーチミン",
+      "ホーチミン 二日酔い スープ",
+      "1区 夜食",
+      "ブイビエン 韓国料理",
+      "DOYA JJAMBBONG"
+    ],
+    intro:
+      "ホーチミン1区でカラオケや夜の集まりの後、温かいスープ、辛い麺、シェアできる料理を探すことがあります。DOYA JJAMBBONG は 77i Bùi Thị Xuân, District 1 にある韓国中華レストランで、韓国式チャンポン、ジャージャー麺、タンスユク、餃子を提供しています。",
+    sections: [
+      {
+        heading: "1. カラオケ後は温かい麺が食べやすい",
+        body:
+          "韓国式チャンポンは赤い辛口スープ、麺、野菜、海鮮の旨味を楽しめる一杯です。ホーチミン カラオケ後、夜食、締めの辛い麺を探す方に合います。"
+      },
+      {
+        heading: "2. 辛くない料理も選べます",
+        body:
+          "辛いものが苦手な方にはジャージャー麺、炒飯、タンスユク、餃子があります。グループで辛い料理と辛くない料理を一緒に選びやすいメニューです。"
+      },
+      {
+        heading: "3. 1区中心部から行きやすい",
+        body:
+          "DOYA はブイビエン、ファングーラオ、ベンタイン市場、中心部ホテルからアクセスしやすい場所にあります。ホーチミン 夜食、1区 韓国料理、カラオケ後 食事の検索意図と相性が良い立地です。"
+      },
+      {
+        heading: "4. 深夜03:30まで営業",
+        body:
+          "サイトの最新情報では、営業時間は10:30から深夜03:30までです。遅い時間に来店する場合は、電話または Zalo 084 337 7788 で確認すると安心です。"
+      },
+      {
+        heading: "5. 持ち帰り・配達の相談も可能",
+        body:
+          "ホテルで食べたい場合は、電話または Zalo で持ち帰りや配達を相談できます。約5km圏内の無料配達は時間、場所、注文状況により確認が必要です。"
+      }
+    ],
+    faq: [
+      {
+        question: "ホーチミンでカラオケ後に何を食べるのが良いですか？",
+        answer:
+          "温かい料理なら韓国式チャンポン、辛くない料理ならジャージャー麺、炒飯、タンスユク、餃子が選びやすいです。"
+      },
+      {
+        question: "DOYA はどこにありますか？",
+        answer:
+          "77i Bùi Thị Xuân, District 1, Ho Chi Minh City にあります。ブイビエン、ファングーラオ、ベンタイン市場からアクセスしやすい場所です。"
+      },
+      {
+        question: "深夜も営業していますか？",
+        answer:
+          "サイトの最新情報では10:30から深夜03:30まで営業しています。遅い時間は電話または Zalo 084 337 7788 で確認してください。"
+      },
+      {
+        question: "配達できますか？",
+        answer:
+          "電話または Zalo 084 337 7788 で持ち帰りや約5km圏内の配達について相談できます。"
+      }
+    ],
+    cta:
+      "ホーチミンでカラオケ後の夜食や締めの韓国チャンポンを探しているなら、1区の DOYA JJAMBBONG へ。電話/Zalo 084 337 7788。"
+  },
   {
     locale: "zh",
     slug: "zha-jiang-mian-chao-ma-mian-jajangmyeon-jjambbong-hu-zhi-ming",
