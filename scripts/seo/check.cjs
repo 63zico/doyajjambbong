@@ -16,12 +16,30 @@ const norm = s => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'
 function validate(posts, added, records) {
   const errors = [], seen = new Set();
   const today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  // Translations share a topic; later translations retain the first topic date.
+  const topics = new Map();
+  for (const p of added) {
+    const topic = p.alternateGroup || `${p.locale}/${p.slug}`;
+    if (!topics.has(topic) || p.date < topics.get(topic)) topics.set(topic, p.date);
+  }
   const dayCounts = new Map();
-  for (const p of added) dayCounts.set(p.date, (dayCounts.get(p.date)||0)+1);
+  for (const day of topics.values()) dayCounts.set(day, (dayCounts.get(day)||0)+1);
   for (const [day,count] of dayCounts) {
     if(count>1) errors.push(`Daily publication limit exceeded: ${day}`);
     const end=Date.parse(day);
-    if(added.filter(p=>Date.parse(p.date)<=end && Date.parse(p.date)>end-7*86400000).length>3) errors.push(`Seven-day publication limit exceeded: ${day}`);
+    if([...topics.values()].filter(date=>Date.parse(date)<=end && Date.parse(date)>end-7*86400000).length>2) errors.push(`Seven-day publication limit exceeded: ${day}`);
+  }
+  for (const group of new Set(added.map(p=>p.alternateGroup).filter(Boolean))) {
+    const members=posts.filter(p=>p.alternateGroup===group);
+    const locales=members.map(p=>p.locale);
+    if(new Set(locales).size!==locales.length) errors.push(`${group}: duplicate language`);
+    const groupRecords=added.filter(p=>p.alternateGroup===group).map(p=>records.find(r=>r.key===`${p.locale}/${p.slug}`));
+    const expected=groupRecords[0]?.targetLocales;
+    if(!Array.isArray(expected) || !expected.length || new Set(expected).size!==expected.length || expected.some(l=>!['vi','ko','en','zh','ja'].includes(l))) errors.push(`${group}: missing valid targetLocales`);
+    else if([...locales].sort().join()!==[...expected].sort().join()) errors.push(`${group}: incomplete language group`);
+    for(const r of groupRecords) {
+      if(!r || JSON.stringify(r.targetLocales)!==JSON.stringify(expected) || r.translationReviewed!==true || !r.audienceReason) errors.push(`${group}: missing language review/audience evidence`);
+    }
   }
   for (const p of posts) {
     const key = `${p.locale}/${p.slug}`;

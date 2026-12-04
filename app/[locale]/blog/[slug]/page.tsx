@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<PageParams>
         ? {
             languages: {
               ...Object.fromEntries(alternatePosts.map((alternatePost) => [alternatePost.locale, `${site.baseUrl}${blogPath(alternatePost.locale, alternatePost.slug)}`])),
-              "x-default": `${site.baseUrl}${blogPath(site.defaultLocale as Locale, alternatePosts.find((alternatePost) => alternatePost.locale === site.defaultLocale)?.slug ?? post.slug)}`
+              "x-default": `${site.baseUrl}${blogPath((alternatePosts.find((alternatePost) => alternatePost.locale === site.defaultLocale) ?? post).locale, (alternatePosts.find((alternatePost) => alternatePost.locale === site.defaultLocale) ?? post).slug)}`
             }
           }
         : {})
