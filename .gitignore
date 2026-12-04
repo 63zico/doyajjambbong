@@ -11,3 +11,4 @@ doya-homepage-preview.png
 .vercel
 tmp/
 doya-qa-*.png
+.seo-publish.lock/

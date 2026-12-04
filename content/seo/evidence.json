@@ -1,0 +1,16 @@
+[
+  {
+    "key": "vi/tangsuyuk-va-kkanpunggi-khac-nhau-the-nao",
+    "intent": "compare-tangsuyuk-kkanpunggi",
+    "novelty": "117 existing blog posts reviewed; no dedicated comparison of these two fried dishes. Existing menu pages describe each separately. This guide helps choose between them without duplicating the noodle-combo article.",
+    "status": "verified",
+    "verifiedAt": "2026-12-04",
+    "sources": [
+      "data/menu-details.ts: tangsuyuk-korean-sweet-sour-pork.vi",
+      "data/menu-details.ts: kkanpunggi-spicy-garlic-fried-chicken.vi",
+      "https://doyajjambbong.com/vi/menu/tangsuyuk-korean-sweet-sour-pork",
+      "https://doyajjambbong.com/vi/menu/kkanpunggi-spicy-garlic-fried-chicken"
+    ],
+    "limitations": "No search volume or ranking claim. No fixed prices, portion sizes, availability, allergy guarantee or new promotion."
+  }
+]

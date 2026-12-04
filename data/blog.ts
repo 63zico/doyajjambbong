@@ -1,3 +1,4 @@
+import automatedPosts from "@/content/seo/published.json";
 import { Locale, site } from "@/lib/site";
 
 export type BlogPost = {
@@ -17,6 +18,7 @@ export type BlogPost = {
   intro: string;
   sections: { heading: string; body: string }[];
   cta: string;
+  relatedLinks?: { label: string; href: string }[];
 };
 
 const sharedDate = "2026-05-20";
@@ -45,6 +47,7 @@ const chineseJajangmyeonChamponDate = "2026-08-06";
 const karaokeAfterHangoverFoodDate = "2026-08-15";
 
 export const blogPosts: BlogPost[] = [
+  ...(automatedPosts as BlogPost[]),
   {
     locale: "ko",
     slug: "ho-chi-minh-karaoke-after-hangover-jjambbong-district-1",

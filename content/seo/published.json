@@ -1,0 +1,60 @@
+[
+  {
+    "locale": "vi",
+    "slug": "tangsuyuk-va-kkanpunggi-khac-nhau-the-nao",
+    "title": "Tangsuyuk và kkanpunggi khác nhau thế nào? Cách chọn món chiên tại DOYA",
+    "description": "So sánh thịt heo chiên sốt chua ngọt tangsuyuk và gà chiên sốt cay tỏi kkanpunggi để chọn món ăn chung tại DOYA JJAMBBONG Quận 1.",
+    "eyebrow": "Chọn món chiên Hàn-Trung",
+    "date": "2026-12-04",
+    "readTime": "3 phút",
+    "image": "/images/menu/doya-tangsuyuk.jpg",
+    "imageAlt": "Món tangsuyuk tại DOYA JJAMBBONG",
+    "keywords": [
+      "tangsuyuk và kkanpunggi",
+      "thịt heo chiên sốt chua ngọt",
+      "gà chiên sốt cay tỏi"
+    ],
+    "intro": "Bạn muốn gọi một món chiên để ăn chung nhưng chưa biết chọn tangsuyuk hay kkanpunggi? Hai món đều xuất hiện trong thực đơn Hàn-Trung của DOYA, nhưng khác nhau ở loại thịt và vị sốt. Hãy bắt đầu bằng hai câu hỏi: cả bàn muốn ăn thịt heo hay thịt gà, và có thích vị cay tỏi không?",
+    "sections": [
+      {
+        "heading": "Tangsuyuk: thịt heo và sốt chua ngọt",
+        "body": "Tangsuyuk là thịt heo chiên sốt chua ngọt kiểu Hàn. Thực đơn DOYA mô tả đây là món không cay, có thể gọi cùng mì tương đen jajangmyeon hoặc mì nước jjambbong. Nếu bạn đã chọn một tô mì cay và muốn thêm món chiên có vị khác, tangsuyuk là một gợi ý để cả bàn cân nhắc."
+      },
+      {
+        "heading": "Kkanpunggi: thịt gà và sốt cay tỏi",
+        "body": "Kkanpunggi là gà chiên sốt cay tỏi. So với vị chua ngọt của tangsuyuk, điểm khác biệt cần nhớ là thịt gà và vị cay tỏi rõ hơn. Nếu cả bàn thích món chiên có vị cay, hãy xem trang món kkanpunggi trước khi quyết định. Đừng chọn chỉ dựa vào ảnh vì hai món có thể đều trông như những miếng thịt chiên phủ sốt."
+      },
+      {
+        "heading": "Chọn theo khẩu vị của cả bàn",
+        "body": "Nếu có người không thích ăn cay, hãy hỏi họ trước khi gọi kkanpunggi để chia sẻ. Nếu cả bàn muốn món thịt heo với sốt chua ngọt, có thể chọn tangsuyuk. Việc thích ăn thịt gà không đồng nghĩa với thích sốt cay tỏi, nên hãy xác nhận cả loại thịt lẫn vị sốt. Bạn cũng có thể xem lại món mì đã chọn để tránh gọi toàn những món có cùng vị cay."
+      },
+      {
+        "heading": "Kiểm tra giá, khẩu phần và tình trạng món trước khi chốt",
+        "body": "Xem thực đơn hiện tại để kiểm tra giá và hỏi nhân viên về khẩu phần phù hợp với số người ăn. Bài viết này không ấn định một đĩa đủ cho bao nhiêu người vì còn phụ thuộc vào các món khác và sức ăn. Nếu cần tránh một thành phần cụ thể, hãy hỏi trực tiếp về nguyên liệu và cách chế biến; tên món hoặc mô tả vị không phải là danh sách thành phần đầy đủ."
+      },
+      {
+        "heading": "Một câu hỏi ngắn giúp gọi đúng món",
+        "body": "Bạn có thể hỏi: “Bàn mình muốn gọi món chiên để ăn chung. Tangsuyuk là thịt heo sốt chua ngọt, còn kkanpunggi là gà sốt cay tỏi đúng không? Hôm nay còn món nào và khẩu phần thế nào?” Cách hỏi này giúp xác nhận lựa chọn trước khi gọi thêm mì, đồng thời tránh tự suy đoán về món đang có sẵn."
+      }
+    ],
+    "cta": "Xem hai trang món bên dưới, kiểm tra thực đơn hiện tại rồi liên hệ DOYA để xác nhận món trước khi đặt.",
+    "relatedLinks": [
+      {
+        "label": "Tangsuyuk: thịt heo sốt chua ngọt",
+        "href": "/vi/menu/tangsuyuk-korean-sweet-sour-pork"
+      },
+      {
+        "label": "Kkanpunggi: gà sốt cay tỏi",
+        "href": "/vi/menu/kkanpunggi-spicy-garlic-fried-chicken"
+      },
+      {
+        "label": "Xem thực đơn DOYA",
+        "href": "/vi/menu"
+      },
+      {
+        "label": "Đặt món và giao hàng",
+        "href": "/vi/korean-food-delivery-ho-chi-minh"
+      }
+    ]
+  }
+]

@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seo:check": "node scripts/seo/check.cjs",
+    "seo:inventory": "node scripts/seo/check.cjs --inventory",
+    "seo:test": "node --test scripts/seo/check.test.cjs"
   },
   "dependencies": {
     "next": "16.2.6",

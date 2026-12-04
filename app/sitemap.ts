@@ -3,6 +3,8 @@ import { blogPath, blogPosts, getBlogAlternatePosts } from "@/data/blog";
 import { menuDetailSlugs, menuDetailUrl } from "@/data/menu-details";
 import { absoluteUrl, Locale, paths, site } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const rootPages = [
     {

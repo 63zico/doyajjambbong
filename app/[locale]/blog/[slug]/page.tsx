@@ -175,6 +175,15 @@ export default async function BlogPostPage({ params }: { params: Promise<PagePar
                   <p className="text-base font-black text-ink">{post.cta}</p>
                 </div>
                 {post.faq?.length ? <BlogFaqSection post={post} /> : null}
+                {post.relatedLinks?.length ? (
+                  <nav aria-label={post.cta} className="mt-6 flex flex-wrap gap-3">
+                    {post.relatedLinks.map((link) => (
+                      <Link key={link.href} href={link.href} className="rounded-md border border-ink/20 px-4 py-3 font-bold text-chili hover:underline">
+                        {link.label}
+                      </Link>
+                    ))}
+                  </nav>
+                ) : null}
                 <RelatedBlogLinks locale={locale} slug={post.slug} />
               </div>
 

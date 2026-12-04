@@ -64,6 +64,7 @@ export function absoluteUrl(locale: Locale, slug: PageSlug = "") {
 }
 
 export function ogImageUrl(locale: Locale, slug: PageSlug = "") {
-  const page = slug || "home";
-  return `${site.baseUrl}/api/og?locale=${locale}&page=${page}`;
+  void locale;
+  void slug;
+  return `${site.baseUrl}/images/doya-jjambbong-hero.png`;
 }
