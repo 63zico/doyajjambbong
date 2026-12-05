@@ -24,3 +24,9 @@
 - Content validation: 118 posts, zero errors. All seven validation tests passed.
 - Live HTTP checks passed for the existing comparison article, Vietnamese/Korean blog indexes, sitemap, robots.txt and article image. Article self-canonical and sitemap inclusion confirmed.
 - Search Console remains unconnected; no ranking or indexing-status claims made. Five-language expansion remains pending, with the existing comparison the first priority for a content pass.
+
+## 2026-12-05 — User-requested Korean restaurant keyword update
+
+- Improved existing Korean article ho-chi-minh-korean-restaurant-doya-jjambbong for 호치민 한식당; retained URL, original date and language group. No new topic created.
+- Replaced SEO-facing copy with practical menu selection/location/order guidance, removed unverified free-delivery radius, added Korean menu/contact/delivery links. Live Korean menu and location pages returned 200 and confirmed address/phone.
+- Seven tests, lint and 266-page build passed. Deployment https://3cdb71b4.doya-jjambbong-website.pages.dev succeeded; updated title and menu link verified on public domain. Search Console not connected; no ranking claim.

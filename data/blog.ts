@@ -1271,68 +1271,90 @@ export const blogPosts: BlogPost[] = [
       "Muốn thử mì lạnh Hàn Quốc ở Quận 1? Ghé DOYA JJAMBBONG tại 77i Bùi Thị Xuân hoặc gọi/Zalo 084 337 7788 để hỏi món trước khi đến."
   },
   {
-    locale: "ko",
-    slug: "ho-chi-minh-korean-restaurant-doya-jjambbong",
-    title: "호치민 한식당 찾는다면? 1군 도야짬뽕에서 즐기는 한국식 중화요리",
-    description:
-      "호치민 한식당, 호치민 1군 한식당, 부이비엔·벤탄시장 근처 한국음식을 찾는 손님에게 도야짬뽕의 짬뽕, 짜장면, 탕수육, 배달 정보를 안내합니다.",
-    eyebrow: "호치민 한식당",
-    date: koreanRestaurantHoChiMinhDate,
-    readTime: "5분",
-    image: "/images/blog/district-1-best-restaurant-doya-01.jpg",
-    imageAlt: "호치민 한식당 도야짬뽕 1군 한국식 중화요리 메뉴",
-    gallery: [
-      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "호치민 1군 도야짬뽕 매장 외관" },
-      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "호치민 한식당 도야짬뽕 해물짬뽕" },
-      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "호치민 한식당 한국식 짜장면" },
-      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "호치민 1군 한식당 탕수육" }
-    ],
-    alternateGroup: "korean-restaurant-ho-chi-minh",
-    keywords: [
-      "호치민 한식당",
-      "호치민 1군 한식당",
-      "호치민 한국음식",
-      "호치민 한식 맛집",
-      "부이비엔 한식당",
-      "벤탄시장 한식당",
-      "호치민 짬뽕",
-      "호치민 짜장면",
-      "호치민 탕수육",
-      "도야짬뽕"
-    ],
-    intro:
-      "호치민에서 한식당을 검색하는 손님은 보통 익숙한 맛, 접근성 좋은 위치, 메뉴 사진, 배달 가능 여부를 빠르게 확인하고 싶어합니다. 도야짬뽕은 77i Bùi Thị Xuân, District 1에 있는 한국식 중화요리 매장으로, 짬뽕, 짜장면, 탕수육, 군만두처럼 한국인이 익숙한 메뉴를 1군 중심에서 즐길 수 있습니다.",
-    sections: [
-      {
-        heading: "호치민 1군에서 찾기 쉬운 한식당",
-        body:
-          "도야짬뽕은 부이비엔, 팜응우라오, 벤탄시장, 1군 호텔가에서 이동하기 쉬운 위치에 있습니다. 여행자, 교민, 출장 손님이 호치민 한식당 또는 호치민 1군 한식당을 검색했을 때 바로 방문 동선을 잡기 좋습니다."
-      },
-      {
-        heading: "한국식 중화요리라 메뉴 선택이 쉽습니다",
-        body:
-          "일반 한식당과 다르게 도야짬뽕은 한국인이 중국집에서 기대하는 짬뽕, 짜장면, 탕수육, 볶음밥, 군만두 중심의 메뉴를 제공합니다. 매운 국물이 생각나면 짬뽕, 맵지 않은 메뉴가 필요하면 짜장면, 여럿이 나눠 먹을 메뉴가 필요하면 탕수육을 고르면 됩니다."
-      },
-      {
-        heading: "외국인도 검색하는 Korean restaurant 키워드",
-        body:
-          "외국인 손님은 Korean restaurant Ho Chi Minh, Korean food District 1, Korean restaurant near Bui Vien처럼 영어로 검색하는 경우가 많습니다. 도야짬뽕 블로그는 한국어, 베트남어, 영어, 중국어, 일본어 페이지를 연결해 각 언어 검색 의도에 맞게 안내합니다."
-      },
-      {
-        heading: "방문, 포장, 배달 문의까지 연결",
-        body:
-          "매장에서 먹기 어렵다면 전화 또는 Zalo 084 337 7788로 포장과 배달 가능 여부를 문의할 수 있습니다. 매장 반경 약 5km 이내 무료 배달 가능 여부도 위치와 시간대에 따라 확인할 수 있습니다."
-      }
-    ],
-    faq: [
-      { question: "도야짬뽕은 호치민 한식당인가요?", answer: "네. 도야짬뽕은 호치민 1군에 있는 한국식 중화요리 매장으로 짬뽕, 짜장면, 탕수육 같은 한국식 메뉴를 제공합니다." },
-      { question: "도야짬뽕 주소는 어디인가요?", answer: "주소는 77i Bùi Thị Xuân, District 1, Ho Chi Minh City입니다." },
-      { question: "부이비엔이나 벤탄시장 근처에서 가기 좋나요?", answer: "네. 1군 중심에 있어 부이비엔, 팜응우라오, 벤탄시장, 호텔가에서 이동하기 좋습니다." },
-      { question: "배달도 가능한가요?", answer: "전화 또는 Zalo 084 337 7788로 문의하면 매장 반경 약 5km 이내 무료 배달 가능 여부를 확인할 수 있습니다." }
-    ],
-    cta:
-      "호치민 한식당을 찾고 있다면 도야짬뽕에서 짬뽕, 짜장면, 탕수육 조합을 확인해보세요. 전화·Zalo: 084 337 7788"
-  },
+  "locale": "ko",
+  "slug": "ho-chi-minh-korean-restaurant-doya-jjambbong",
+  "title": "호치민 한식당 찾을 때: 1군 도야짬뽕 메뉴·위치·주문 안내",
+  "description": "호치민 한식당을 찾는 여행객을 위한 도야짬뽕 안내. 1군의 한국식 중화요리 메뉴, 짬뽕·짜장면·탕수육 선택법과 위치, 방문·배달 문의 방법을 확인하세요.",
+  "eyebrow": "호치민 한식당",
+  "date": "2026-07-29",
+  "readTime": "5분",
+  "image": "/images/blog/district-1-best-restaurant-doya-01.jpg",
+  "imageAlt": "호치민 한식당 도야짬뽕 1군 한국식 중화요리 메뉴",
+  "gallery": [
+    {
+      "src": "/images/store/doya-district-1-exterior-sunset.png",
+      "alt": "호치민 1군 도야짬뽕 매장 외관"
+    },
+    {
+      "src": "/images/menu/doya-seafood-jjambbong.jpg",
+      "alt": "호치민 한식당 도야짬뽕 해물짬뽕"
+    },
+    {
+      "src": "/images/menu/doya-jajangmyeon.jpg",
+      "alt": "호치민 한식당 한국식 짜장면"
+    },
+    {
+      "src": "/images/menu/doya-tangsuyuk.jpg",
+      "alt": "호치민 1군 한식당 탕수육"
+    }
+  ],
+  "alternateGroup": "korean-restaurant-ho-chi-minh",
+  "keywords": [
+    "호치민 한식당",
+    "호치민 1군 한식당",
+    "호치민 한국식 중화요리",
+    "호치민 짬뽕",
+    "호치민 짜장면"
+  ],
+  "intro": "호치민에서 익숙한 한국 음식이 생각날 때, 먹고 싶은 메뉴부터 정하면 식당을 고르기 쉽습니다. 도야짬뽕은 호치민 1군의 한국식 중화요리 매장입니다. 짬뽕·짜장면·탕수육을 찾는 분이라면 아래 메뉴 선택법과 위치, 주문 방법을 확인해보세요.",
+  "sections": [
+    {
+      "heading": "호치민 한식당을 고르기 전, 원하는 메뉴부터 확인하세요",
+      "body": "한식당을 찾더라도 고기구이, 찌개, 면 요리 중 무엇을 먹고 싶은지에 따라 선택이 달라집니다. 도야짬뽕은 한국식 중화요리를 중심으로 안내하는 매장입니다. 방문 전에 메뉴 사진을 보고 짬뽕이나 짜장면처럼 원하는 음식이 있는지 확인하면 좋습니다."
+    },
+    {
+      "heading": "짬뽕·짜장면·탕수육, 어떻게 고를까요?",
+      "body": "매운 국물과 면이 생각나면 짬뽕, 매운 국물 대신 소스에 비벼 먹는 면을 원하면 짜장면을 살펴보세요. 탕수육은 달고 새콤한 소스의 돼지고기 튀김으로 함께 나눠 먹을 때 고려할 수 있습니다. 가격과 현재 주문 가능한 메뉴는 전체 메뉴와 매장 문의로 확인하세요."
+    },
+    {
+      "heading": "1군 매장 위치와 찾아오는 방법",
+      "body": "도야짬뽕 주소는 77I Bùi Thị Xuân, 호치민 1군입니다. 지도에서 정확한 주소를 확인한 뒤 출발하세요. 부이비엔이나 벤탄시장 주변에서 출발하더라도 출발 지점과 교통 상황에 따라 이동 시간이 달라지므로 정해진 도보 시간을 가정하지 않는 것이 좋습니다."
+    },
+    {
+      "heading": "방문·포장·배달 전에 확인할 내용",
+      "body": "전화 또는 Zalo 084 337 7788로 방문과 주문을 문의할 수 있습니다. 배달을 원하면 받을 주소, 주문할 메뉴와 수량을 전달하고 배달 가능 여부·요금·예상 시간을 확인하세요. 늦은 시간에는 좌석과 주문 마감 여부도 먼저 물어보세요. 무료 배달이나 일정한 도착 시간을 미리 가정하지 마세요."
+    }
+  ],
+  "faq": [
+    {
+      "question": "도야짬뽕에서는 어떤 한국 음식을 먹을 수 있나요?",
+      "answer": "짬뽕·짜장면·탕수육 등 한국식 중화요리를 살펴볼 수 있습니다. 원하는 음식이 있는지 현재 메뉴를 확인하세요."
+    },
+    {
+      "question": "호치민 1군 도야짬뽕 주소는 어디인가요?",
+      "answer": "77I Bùi Thị Xuân, 호치민 1군입니다. 위치 페이지에서 지도를 확인하세요."
+    },
+    {
+      "question": "배달비와 배달 가능한 지역은 어떻게 확인하나요?",
+      "answer": "전화 또는 Zalo 084 337 7788로 받을 주소와 주문 내용을 전달해 확인하세요."
+    }
+  ],
+  "cta": "호치민 한식당을 찾고 있다면 도야짬뽕에서 짬뽕, 짜장면, 탕수육 조합을 확인해보세요. 전화·Zalo: 084 337 7788",
+  "relatedLinks": [
+    {
+      "label": "한국어 전체 메뉴",
+      "href": "/ko/menu"
+    },
+    {
+      "label": "매장 위치·연락처",
+      "href": "/ko/location-contact"
+    },
+    {
+      "label": "배달·주문 안내",
+      "href": "/ko/korean-food-delivery-ho-chi-minh"
+    }
+  ]
+},
   {
     locale: "vi",
     slug: "quan-an-han-quoc-ho-chi-minh-doya-jjambbong",
