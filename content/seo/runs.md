@@ -17,3 +17,10 @@
 - Shared practical topics target vi/ko/en/zh/ja; audience-specific subsets require an explicit reason. Five translations count as one topic. New groups require complete targetLocales and recorded translation review. Existing first Vietnamese comparison is prioritized for a future translation pass; no translations were generated in this configuration change.
 - Corrected x-default fallback to use a real alternate URL when Vietnamese is unavailable.
 - Validation: seven tests, lint, production build, and all 1,110 sitemap language links resolve to built pages.
+
+## 2026-12-05 — Scheduled technical check
+
+- Non-publication day: performed technical maintenance; no new topic or translation published and no deployment triggered.
+- Content validation: 118 posts, zero errors. All seven validation tests passed.
+- Live HTTP checks passed for the existing comparison article, Vietnamese/Korean blog indexes, sitemap, robots.txt and article image. Article self-canonical and sitemap inclusion confirmed.
+- Search Console remains unconnected; no ranking or indexing-status claims made. Five-language expansion remains pending, with the existing comparison the first priority for a content pass.
