@@ -30,3 +30,10 @@
 - Improved existing Korean article ho-chi-minh-korean-restaurant-doya-jjambbong for 호치민 한식당; retained URL, original date and language group. No new topic created.
 - Replaced SEO-facing copy with practical menu selection/location/order guidance, removed unverified free-delivery radius, added Korean menu/contact/delivery links. Live Korean menu and location pages returned 200 and confirmed address/phone.
 - Seven tests, lint and 266-page build passed. Deployment https://3cdb71b4.doya-jjambbong-website.pages.dev succeeded; updated title and menu link verified on public domain. Search Console not connected; no ranking claim.
+
+## 2026-12-06 — Scheduled multilingual technical audit
+
+- Content validation passed: 118 posts, no structural errors. No content edits or deployment today.
+- Attempted public fetch/canonical/reciprocal hreflang audit across all 118 blog URLs. Successfully fetched pages showed no canonical or alternate-link mismatch; a substantial subset of concurrent requests failed at transport level. This is an incomplete audit, not evidence of missing pages or Google indexing failure.
+- Sequential recheck of /ko/blog/ho-chi-minh-jjambbong-district-1 returned HTTP 200 after its initial fetch failure. Direct Pages alias probe timed out. Avoided further bulk requests and did not modify routing or deploy on this evidence.
+- Five-language comparison expansion remains pending. Search Console remains unconnected. No search performance claim or user action required from this transient observation.
