@@ -55,6 +55,243 @@
         "label": "Đặt món và giao hàng",
         "href": "/vi/korean-food-delivery-ho-chi-minh"
       }
-    ]
+    ],
+    "alternateGroup": "compare-tangsuyuk-kkanpunggi"
+  },
+  {
+    "locale": "ko",
+    "slug": "tangsuyuk-vs-kkanpunggi",
+    "title": "탕수육과 깐풍기 차이: 도야에서 함께 먹을 튀김 고르기",
+    "description": "돼지고기와 새콤달콤한 소스의 탕수육, 닭고기와 매콤한 마늘 소스의 깐풍기를 비교해 일행에게 맞는 메뉴를 골라보세요.",
+    "eyebrow": "메뉴 선택 안내",
+    "date": "2026-12-07",
+    "readTime": "3분",
+    "image": "/images/menu/doya-tangsuyuk.jpg",
+    "imageAlt": "도야짬뽕의 탕수육",
+    "keywords": [
+      "메뉴 선택 안내",
+      "tangsuyuk",
+      "kkanpunggi"
+    ],
+    "intro": "탕수육과 깐풍기 중 어떤 메뉴를 함께 먹을지 고민된다면 고기 종류와 소스부터 비교해보세요. 일행이 돼지고기와 닭고기 중 무엇을 원하는지, 매콤한 마늘 맛을 좋아하는지 확인하면 선택이 쉬워집니다.",
+    "sections": [
+      {
+        "heading": "탕수육은 돼지고기와 새콤달콤한 소스",
+        "body": "도야 메뉴에서 탕수육은 맵지 않은 새콤달콤한 소스의 돼지고기 튀김으로 안내합니다. 짜장면이나 짬뽕과 함께 고려할 수 있습니다. 이미 매운 국물 면을 골랐다면 다른 맛의 튀김을 함께 나누는 선택지가 됩니다."
+      },
+      {
+        "heading": "깐풍기는 닭고기와 매콤한 마늘 소스",
+        "body": "깐풍기는 매콤한 마늘 소스의 닭고기 튀김입니다. 탕수육과 비교할 때 고기 종류와 소스의 매운맛이 주요 차이입니다. 두 음식 모두 소스를 입힌 튀김처럼 보일 수 있으므로 사진만으로 선택하지 말고 메뉴 설명도 확인하세요."
+      },
+      {
+        "heading": "일행의 취향에 맞춰 고르기",
+        "body": "매운맛을 좋아하지 않는 사람이 있다면 깐풍기를 함께 주문하기 전에 물어보세요. 닭고기를 좋아한다고 매콤한 마늘 소스도 좋아하는 것은 아닙니다. 주문한 면 요리와 함께 생각해 맛이 한쪽으로 치우치지 않도록 고를 수 있습니다."
+      },
+      {
+        "heading": "가격·양·주문 가능 여부 확인",
+        "body": "현재 메뉴에서 가격을 확인하고 인원에 맞는 양은 직원에게 문의하세요. 한 접시가 몇 명에게 충분한지는 다른 음식과 식사량에 따라 다릅니다. 피해야 하는 재료가 있다면 재료와 조리 방법을 직접 확인하세요. 메뉴 이름은 전체 재료 목록이 아닙니다."
+      },
+      {
+        "heading": "주문 전에 이렇게 물어보세요",
+        "body": "“탕수육은 돼지고기에 새콤달콤한 소스, 깐풍기는 닭고기에 매콤한 마늘 소스가 맞나요? 오늘 주문 가능한 메뉴와 양을 알려주세요.” 이렇게 확인하면 메뉴와 주문 가능 여부를 추측하지 않고 고를 수 있습니다."
+      }
+    ],
+    "cta": "아래 메뉴와 주문 안내를 확인하고 매장에 문의하세요.",
+    "relatedLinks": [
+      {
+        "label": "탕수육 메뉴",
+        "href": "/ko/menu/tangsuyuk-korean-sweet-sour-pork"
+      },
+      {
+        "label": "깐풍기 메뉴",
+        "href": "/ko/menu/kkanpunggi-spicy-garlic-fried-chicken"
+      },
+      {
+        "label": "전체 메뉴",
+        "href": "/ko/menu"
+      },
+      {
+        "label": "주문·배달 안내",
+        "href": "/ko/korean-food-delivery-ho-chi-minh"
+      }
+    ],
+    "alternateGroup": "compare-tangsuyuk-kkanpunggi"
+  },
+  {
+    "locale": "en",
+    "slug": "tangsuyuk-vs-kkanpunggi",
+    "title": "Tangsuyuk vs kkanpunggi: choosing a sharing dish at DOYA",
+    "description": "Compare sweet-and-sour fried pork with spicy garlic fried chicken before choosing a sharing dish at DOYA JJAMBBONG in District 1.",
+    "eyebrow": "Choosing your meal",
+    "date": "2026-12-07",
+    "readTime": "3 min",
+    "image": "/images/menu/doya-tangsuyuk.jpg",
+    "imageAlt": "Tangsuyuk at DOYA JJAMBBONG",
+    "keywords": [
+      "Choosing your meal",
+      "tangsuyuk",
+      "kkanpunggi"
+    ],
+    "intro": "Deciding between tangsuyuk and kkanpunggi? Both are on DOYA’s Korean-Chinese menu, but the meat and sauce differ. Start by asking whether everyone prefers pork or chicken and whether they enjoy spicy garlic sauce.",
+    "sections": [
+      {
+        "heading": "Tangsuyuk: pork with sweet-and-sour sauce",
+        "body": "DOYA describes tangsuyuk as non-spicy fried pork with sweet-and-sour sauce. Consider it alongside jajangmyeon or jjambbong. If you have already chosen spicy noodle soup, it offers a different flavour for the table to share."
+      },
+      {
+        "heading": "Kkanpunggi: chicken with spicy garlic sauce",
+        "body": "Kkanpunggi is fried chicken with spicy garlic sauce. Compared with tangsuyuk, remember the different meat and the more pronounced spicy garlic flavour. Both can look like pieces of fried meat coated in sauce, so read the menu description rather than choosing from the photo alone."
+      },
+      {
+        "heading": "Check what everyone enjoys",
+        "body": "Ask anyone who dislikes spicy food before ordering kkanpunggi to share. Liking chicken does not necessarily mean liking spicy garlic sauce. Consider the noodles you have chosen too, so that every dish does not have the same spicy flavour."
+      },
+      {
+        "heading": "Confirm price, portion and availability",
+        "body": "Check the current menu for prices and ask staff about a suitable portion for your group. This guide does not specify how many people one plate serves: appetites and other dishes matter. If you need to avoid an ingredient, ask about ingredients and preparation directly. A dish name is not a complete ingredient list."
+      },
+      {
+        "heading": "A useful question before ordering",
+        "body": "Try asking: “Is tangsuyuk pork with sweet-and-sour sauce, and kkanpunggi chicken with spicy garlic sauce? Which is available today, and what is the portion like?” This confirms your choice without assuming availability."
+      }
+    ],
+    "cta": "Check the menu links below and contact DOYA before ordering.",
+    "relatedLinks": [
+      {
+        "label": "Tangsuyuk menu",
+        "href": "/en/menu/tangsuyuk-korean-sweet-sour-pork"
+      },
+      {
+        "label": "Kkanpunggi menu",
+        "href": "/en/menu/kkanpunggi-spicy-garlic-fried-chicken"
+      },
+      {
+        "label": "Full menu",
+        "href": "/en/menu"
+      },
+      {
+        "label": "Ordering and delivery",
+        "href": "/en/korean-food-delivery-ho-chi-minh"
+      }
+    ],
+    "alternateGroup": "compare-tangsuyuk-kkanpunggi"
+  },
+  {
+    "locale": "zh",
+    "slug": "tangsuyuk-vs-kkanpunggi",
+    "title": "糖醋肉和干烹鸡有什么区别？DOYA分享菜点单指南",
+    "description": "比较韩式糖醋炸猪肉与蒜香辣汁炸鸡，了解肉类和酱汁的区别，在胡志明市第1郡DOYA选择适合一起分享的菜。",
+    "eyebrow": "点菜指南",
+    "date": "2026-12-07",
+    "readTime": "3分钟",
+    "image": "/images/menu/doya-tangsuyuk.jpg",
+    "imageAlt": "DOYA的韩式糖醋肉",
+    "keywords": [
+      "点菜指南",
+      "tangsuyuk",
+      "kkanpunggi"
+    ],
+    "intro": "想点一道炸物分享，却不知道选糖醋肉还是干烹鸡？两道菜都在DOYA的韩式中华料理菜单上，区别主要是肉类和酱汁。先问问同桌更想吃猪肉还是鸡肉，以及是否喜欢蒜香辣味。",
+    "sections": [
+      {
+        "heading": "糖醋肉：猪肉配酸甜酱汁",
+        "body": "DOYA菜单将Tangsuyuk介绍为不辣的韩式糖醋炸猪肉，可以搭配韩式炸酱面或辣汤面。如果已经选了辣汤面，糖醋肉能提供另一种口味，适合一起分享。"
+      },
+      {
+        "heading": "干烹鸡：鸡肉配蒜香辣汁",
+        "body": "Kkanpunggi是蒜香辣汁炸鸡。与糖醋肉相比，需要注意的是鸡肉和更明显的蒜香辣味。两者看起来都可能是裹着酱汁的炸肉块，因此不要只凭照片点菜，也要看菜单说明。"
+      },
+      {
+        "heading": "先了解同桌的口味",
+        "body": "如果有人不喜欢辣，点干烹鸡分享前先问一问。喜欢鸡肉不代表也喜欢蒜香辣汁。也可以结合已经选好的面食考虑，避免整桌菜都是相近的辣味。"
+      },
+      {
+        "heading": "确认价格、分量和当天供应",
+        "body": "价格请查看当前菜单，适合几个人的分量请询问店员。一盘够几个人吃取决于其他菜品和食量，本文不作固定人数承诺。如果需要避开某种食材，请直接询问原料和制作方式；菜名并不是完整配料表。"
+      },
+      {
+        "heading": "点单前可以这样问",
+        "body": "“糖醋肉是猪肉配酸甜汁，干烹鸡是鸡肉配蒜香辣汁，对吗？今天哪些可以点，分量怎么样？”先确认，再搭配面食，不要自行假设当天供应情况。"
+      }
+    ],
+    "cta": "查看下方菜单和点单说明，并联系DOYA确认。",
+    "relatedLinks": [
+      {
+        "label": "糖醋肉菜单",
+        "href": "/zh/menu/tangsuyuk-korean-sweet-sour-pork"
+      },
+      {
+        "label": "干烹鸡菜单",
+        "href": "/zh/menu/kkanpunggi-spicy-garlic-fried-chicken"
+      },
+      {
+        "label": "完整菜单",
+        "href": "/zh/menu"
+      },
+      {
+        "label": "点单与配送",
+        "href": "/zh/korean-food-delivery-ho-chi-minh"
+      }
+    ],
+    "alternateGroup": "compare-tangsuyuk-kkanpunggi"
+  },
+  {
+    "locale": "ja",
+    "slug": "tangsuyuk-vs-kkanpunggi",
+    "title": "タンスユクとカンプンギの違いは？DOYAの取り分け料理ガイド",
+    "description": "甘酢ソースの豚肉料理タンスユクと、にんにく風味の辛い鶏肉料理カンプンギを比較。DOYAで一緒に食べる一品を選ぶ目安に。",
+    "eyebrow": "料理の選び方",
+    "date": "2026-12-07",
+    "readTime": "3分",
+    "image": "/images/menu/doya-tangsuyuk.jpg",
+    "imageAlt": "DOYAのタンスユク",
+    "keywords": [
+      "料理の選び方",
+      "tangsuyuk",
+      "kkanpunggi"
+    ],
+    "intro": "取り分ける揚げ物を注文するとき、タンスユクとカンプンギで迷っていませんか。どちらもDOYAの韓国式中華料理メニューにありますが、肉とソースが異なります。豚肉と鶏肉のどちらを食べたいか、にんにくの効いた辛い味が好きかを確認しましょう。",
+    "sections": [
+      {
+        "heading": "タンスユク：豚肉と甘酢ソース",
+        "body": "DOYAではタンスユクを、辛くない甘酢ソースの豚肉の揚げ物として紹介しています。ジャージャー麺やチャンポンと組み合わせる候補です。辛いスープ麺を選んだときには、違う味の一品として検討できます。"
+      },
+      {
+        "heading": "カンプンギ：鶏肉と辛いにんにくソース",
+        "body": "カンプンギは、にんにくの効いた辛いソースを使う鶏肉の揚げ物です。タンスユクとの大きな違いは肉の種類とソースの辛さ。どちらもソースを絡めた揚げ物に見えることがあるため、写真だけでなく説明も確認してください。"
+      },
+      {
+        "heading": "一緒に食べる人の好みを確認",
+        "body": "辛い料理が苦手な人がいる場合、カンプンギを取り分ける前に相談しましょう。鶏肉が好きでも、辛いにんにくソースが好みとは限りません。注文する麺料理も考えながら、味が偏らないよう選べます。"
+      },
+      {
+        "heading": "価格・量・注文できるかを確認",
+        "body": "価格は現在のメニューで確認し、人数に合う量はスタッフに相談してください。一皿で何人分になるかは、ほかの料理や食べる量によって異なります。避けたい食材がある場合は、材料と調理方法を直接確認しましょう。料理名だけではすべての材料は分かりません。"
+      },
+      {
+        "heading": "注文前に聞いてみましょう",
+        "body": "「タンスユクは豚肉の甘酢ソース、カンプンギは鶏肉の辛いにんにくソースで合っていますか。今日は注文できますか。量はどのくらいですか」と聞くと、提供状況を思い込まずに選べます。"
+      }
+    ],
+    "cta": "下のメニューと注文案内を確認し、DOYAへお問い合わせください。",
+    "relatedLinks": [
+      {
+        "label": "タンスユクのメニュー",
+        "href": "/ja/menu/tangsuyuk-korean-sweet-sour-pork"
+      },
+      {
+        "label": "カンプンギのメニュー",
+        "href": "/ja/menu/kkanpunggi-spicy-garlic-fried-chicken"
+      },
+      {
+        "label": "全メニュー",
+        "href": "/ja/menu"
+      },
+      {
+        "label": "注文・デリバリー",
+        "href": "/ja/korean-food-delivery-ho-chi-minh"
+      }
+    ],
+    "alternateGroup": "compare-tangsuyuk-kkanpunggi"
   }
 ]

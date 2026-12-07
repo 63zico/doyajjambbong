@@ -37,3 +37,11 @@
 - Attempted public fetch/canonical/reciprocal hreflang audit across all 118 blog URLs. Successfully fetched pages showed no canonical or alternate-link mismatch; a substantial subset of concurrent requests failed at transport level. This is an incomplete audit, not evidence of missing pages or Google indexing failure.
 - Sequential recheck of /ko/blog/ho-chi-minh-jjambbong-district-1 returned HTTP 200 after its initial fetch failure. Direct Pages alias probe timed out. Avoided further bulk requests and did not modify routing or deploy on this evidence.
 - Five-language comparison expansion remains pending. Search Console remains unconnected. No search performance claim or user action required from this transient observation.
+
+## 2026-12-07 — Completed five-language comparison
+
+- Rechecked live Vietnamese tangsuyuk/kkanpunggi menu pages against source descriptions: pork/sweet-and-sour versus chicken/spicy garlic confirmed.
+- Expanded existing comparison into Korean, English, Simplified Chinese and Japanese; preserved Vietnamese URL and 2026-12-04 date. New translations dated 2026-12-07. One topic, no new competing subject.
+- Reviewed localized meaning, meat/sauce facts, ordering cautions and links; complete vi/ko/en/zh/ja group and evidence recorded. No prices, portions, availability or search metrics invented.
+- Seven tests, lint, 270-page build and route/link gates passed. Deployed https://c6aa0fde.doya-jjambbong-website.pages.dev . All five public pages/self-canonicals, reciprocal language links, blog indexes, sitemap inclusion and image verified.
+- Search Console remains unconnected; no indexing or ranking claim.
