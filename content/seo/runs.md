@@ -45,3 +45,9 @@
 - Reviewed localized meaning, meat/sauce facts, ordering cautions and links; complete vi/ko/en/zh/ja group and evidence recorded. No prices, portions, availability or search metrics invented.
 - Seven tests, lint, 270-page build and route/link gates passed. Deployed https://c6aa0fde.doya-jjambbong-website.pages.dev . All five public pages/self-canonicals, reciprocal language links, blog indexes, sitemap inclusion and image verified.
 - Search Console remains unconnected; no indexing or ranking claim.
+
+## 2026-12-08 — Localized comparison labels
+
+- User confirmed proceeding. Refined Korean, English, Simplified Chinese and Japanese comparison keywords from generic labels to specific localized dish/comparison phrases. Vietnamese unchanged. No new article, publication-date change or factual menu claim.
+- These labels appear in the sidebar and metadata; no search-ranking benefit or keyword volume is claimed. Search Console remains unavailable.
+- Seven tests, lint and 270-page build passed. Deployment https://9eb23922.doya-jjambbong-website.pages.dev succeeded. All five public article URLs/self-canonicals verified by publisher; localized phrases and menu link presence independently checked.
