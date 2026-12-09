@@ -51,3 +51,9 @@
 - User confirmed proceeding. Refined Korean, English, Simplified Chinese and Japanese comparison keywords from generic labels to specific localized dish/comparison phrases. Vietnamese unchanged. No new article, publication-date change or factual menu claim.
 - These labels appear in the sidebar and metadata; no search-ranking benefit or keyword volume is claimed. Search Console remains unavailable.
 - Seven tests, lint and 270-page build passed. Deployment https://9eb23922.doya-jjambbong-website.pages.dev succeeded. All five public article URLs/self-canonicals verified by publisher; localized phrases and menu link presence independently checked.
+
+## 2026-12-09 — Post-publication multilingual verification
+
+- No duplicate run found; clean working tree at start. Non-publication day: no new factual evidence or content change warranted a deployment.
+- Content validation passed for 122 posts. Sequential live checks passed for all five comparison pages, their self-canonicals, reciprocal language alternates, locale blog-index inclusion, sitemap inclusion and JPEG image.
+- Preserved original dates and URLs; no artificial freshness update. Search Console remains unconnected, so indexing and search performance were not measured.
