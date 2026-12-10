@@ -2644,41 +2644,96 @@ export const blogPosts: BlogPost[] = [
       "Muốn đặt mì cay Hàn Quốc hoặc món Hàn-Trung tại Quận 1? Gọi hoặc nhắn Zalo DOYA JJAMBBONG: 084 337 7788"
   },
   {
-    locale: "en",
-    slug: "ho-chi-minh-food-delivery-korean-jjambbong",
-    title: "Ho Chi Minh Food Delivery: Korean Jjambbong, Jajangmyeon and Tangsuyuk in District 1",
-    description:
-      "Looking for Ho Chi Minh food delivery, Korean food delivery in District 1, jjambbong delivery or jajangmyeon near Bui Vien? Here is how to order from DOYA JJAMBBONG.",
-    eyebrow: "Ho Chi Minh Food Delivery",
-    date: deliveryClusterDate,
-    readTime: "5 min",
-    image: "/images/blog/doya-delivery-ho-chi-minh.jpg",
-    imageAlt: "Korean food delivery in District 1 from DOYA JJAMBBONG with delivery bag, jjambbong, jajangmyeon and tangsuyuk",
-    gallery: [
-      { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "Jjambbong delivery in Ho Chi Minh District 1" },
-      { src: "/images/menu/doya-jajangmyeon.jpg", alt: "Jajangmyeon Korean black bean noodles for delivery" },
-      { src: "/images/menu/doya-tangsuyuk.jpg", alt: "Tangsuyuk Korean sweet and sour pork for takeaway and delivery" }
-    ],
-    alternateGroup: "ho-chi-minh-food-delivery",
-    keywords: ["Ho Chi Minh food delivery", "Korean food delivery District 1", "jjambbong delivery Ho Chi Minh", "jajangmyeon delivery Saigon", "tangsuyuk delivery District 1", "Korean restaurant delivery near Bui Vien", "District 1 takeaway"],
-    intro:
-      "If you are staying near Bui Vien, Ben Thanh, Pham Ngu Lao, or a District 1 hotel, Korean food delivery can be the easiest way to eat well without leaving your room. DOYA JJAMBBONG is a Korean-Chinese restaurant at 77i Bui Thi Xuan, District 1.",
-    sections: [
-      { heading: "Searches usually combine food and location", body: "Guests rarely search only for delivery. They search Korean food delivery District 1, jjambbong delivery Ho Chi Minh, jajangmyeon delivery Saigon, or food delivery near Bui Vien. This guide connects those searches to real ordering details." },
-      { heading: "Jjambbong for warm spicy noodle delivery", body: "Jjambbong is a spicy Korean-Chinese noodle soup with broth, noodles, vegetables, and seafood. It is a natural choice when you want something warm, filling, and easy to understand from a menu photo." },
-      { heading: "Jajangmyeon and tangsuyuk for sharing", body: "If your group has mixed spice preferences, order jajangmyeon with jjambbong. Tangsuyuk, fried mandu, and fried rice are simple sharing dishes for hotel rooms, offices, and families." },
-      { heading: "What to send before ordering", body: "Send the dish names, quantity, delivery address, hotel or building name, preferred time, and phone number. Clear details help the team confirm availability and timing faster." },
-      { heading: "Delivery area", body: "DOYA JJAMBBONG can offer free delivery within 5km of the restaurant. Please call or message Zalo at 084 337 7788 to confirm current delivery availability." }
-    ],
-    faq: [
-      { question: "Does DOYA JJAMBBONG offer delivery in District 1?", answer: "DOYA JJAMBBONG can offer free delivery within 5km of the restaurant. Call or message Zalo at 084 337 7788 to confirm." },
-      { question: "What dishes are good for delivery?", answer: "Jjambbong, jajangmyeon, tangsuyuk, fried mandu, and fried rice are easy choices for takeaway or delivery." },
-      { question: "Can DOYA deliver near Bui Vien or Ben Thanh?", answer: "If the address is within 5km of the restaurant, delivery may be available. Send the exact address to check." },
-      { question: "How do I order?", answer: "Call or message Zalo 084 337 7788 with dish names, quantity, address, and contact number." }
-    ],
-    cta:
-      "Want Korean food delivery in District 1? Call or Zalo DOYA JJAMBBONG at 084 337 7788 and ask about jjambbong, jajangmyeon, tangsuyuk, takeaway, or delivery."
-  },
+  "locale": "en",
+  "slug": "ho-chi-minh-food-delivery-korean-jjambbong",
+  "title": "Ho Chi Minh Food Delivery: Korean Jjambbong, Jajangmyeon and Tangsuyuk in District 1",
+  "description": "Looking for Ho Chi Minh food delivery, Korean food delivery in District 1, jjambbong delivery or jajangmyeon near Bui Vien? Here is how to order from DOYA JJAMBBONG.",
+  "eyebrow": "Ho Chi Minh Food Delivery",
+  "date": "2026-07-27",
+  "readTime": "5 min",
+  "image": "/images/blog/doya-delivery-ho-chi-minh.jpg",
+  "imageAlt": "Korean food delivery in District 1 from DOYA JJAMBBONG with delivery bag, jjambbong, jajangmyeon and tangsuyuk",
+  "gallery": [
+    {
+      "src": "/images/menu/doya-seafood-jjambbong.jpg",
+      "alt": "Jjambbong delivery in Ho Chi Minh District 1"
+    },
+    {
+      "src": "/images/menu/doya-jajangmyeon.jpg",
+      "alt": "Jajangmyeon Korean black bean noodles for delivery"
+    },
+    {
+      "src": "/images/menu/doya-tangsuyuk.jpg",
+      "alt": "Tangsuyuk Korean sweet and sour pork for takeaway and delivery"
+    }
+  ],
+  "alternateGroup": "ho-chi-minh-food-delivery",
+  "keywords": [
+    "Ho Chi Minh food delivery",
+    "Korean food delivery District 1",
+    "jjambbong delivery Ho Chi Minh",
+    "jajangmyeon delivery Saigon",
+    "tangsuyuk delivery District 1",
+    "Korean restaurant delivery near Bui Vien",
+    "District 1 takeaway"
+  ],
+  "intro": "If you are staying near Bui Vien, Ben Thanh, Pham Ngu Lao, or a District 1 hotel, Korean food delivery can be the easiest way to eat well without leaving your room. DOYA JJAMBBONG is a Korean-Chinese restaurant at 77i Bui Thi Xuan, District 1.",
+  "sections": [
+    {
+      "heading": "Confirm your delivery address before choosing a meal",
+      "body": "Send the full street address and hotel or building name when you contact DOYA. Ask whether delivery is available to that address, what the delivery charge is, and when the order could arrive. If you are staying at a hotel, check where you can meet the driver rather than assuming room delivery."
+    },
+    {
+      "heading": "Jjambbong for warm spicy noodle delivery",
+      "body": "Jjambbong is a spicy Korean-Chinese noodle soup with broth, noodles, vegetables, and seafood. It is a natural choice when you want something warm, filling, and easy to understand from a menu photo."
+    },
+    {
+      "heading": "Jajangmyeon and tangsuyuk for sharing",
+      "body": "If your group has mixed spice preferences, order jajangmyeon with jjambbong. Tangsuyuk, fried mandu, and fried rice are simple sharing dishes for hotel rooms, offices, and families."
+    },
+    {
+      "heading": "What to send before ordering",
+      "body": "Send the dish names, quantity, delivery address, hotel or building name, preferred time, and phone number. Clear details help the team confirm availability and timing faster."
+    },
+    {
+      "heading": "Delivery area",
+      "body": "DOYA JJAMBBONG can offer free delivery within 5km of the restaurant. Please call or message Zalo at 084 337 7788 to confirm current delivery availability."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does DOYA JJAMBBONG offer delivery in District 1?",
+      "answer": "DOYA JJAMBBONG can offer free delivery within 5km of the restaurant. Call or message Zalo at 084 337 7788 to confirm."
+    },
+    {
+      "question": "What dishes are good for delivery?",
+      "answer": "Jjambbong, jajangmyeon, tangsuyuk, fried mandu, and fried rice are easy choices for takeaway or delivery."
+    },
+    {
+      "question": "Can DOYA deliver near Bui Vien or Ben Thanh?",
+      "answer": "If the address is within 5km of the restaurant, delivery may be available. Send the exact address to check."
+    },
+    {
+      "question": "How do I order?",
+      "answer": "Call or message Zalo 084 337 7788 with dish names, quantity, address, and contact number."
+    }
+  ],
+  "cta": "Want Korean food delivery in District 1? Call or Zalo DOYA JJAMBBONG at 084 337 7788 and ask about jjambbong, jajangmyeon, tangsuyuk, takeaway, or delivery.",
+  "relatedLinks": [
+    {
+      "label": "View the current menu",
+      "href": "/en/menu"
+    },
+    {
+      "label": "Contact DOYA about your order",
+      "href": "/en/korean-food-delivery-ho-chi-minh"
+    },
+    {
+      "label": "Restaurant location and contact details",
+      "href": "/en/location-contact"
+    }
+  ]
+},
   {
     locale: "zh",
     slug: "hu-zhi-ming-han-can-wai-mai-doya",
@@ -5068,46 +5123,55 @@ export const blogPosts: BlogPost[] = [
     cta: "At DOYA, start with signature jjambbong and add tangsuyuk for a classic Korean-Chinese combo."
   },
   {
-    locale: "en",
-    slug: "korean-food-delivery-district-1",
-    title: "Korean Food Delivery in District 1: Order Jjambbong, Jajangmyeon and Tangsuyuk",
-    description:
-      "How to ask for Korean food delivery, takeaway or reservation from DOYA JJAMBBONG in District 1 through Zalo, KakaoTalk or phone.",
-    eyebrow: "Delivery District 1",
-    date: sharedDate,
-    readTime: "3 min",
-    image: "/images/menu/doya-tangsuyuk.jpg",
-    imageAlt: "Korean Chinese food delivery District 1 tangsuyuk and jjambbong",
-    keywords: [
-      "Korean food delivery District 1",
-      "Korean food delivery Ho Chi Minh",
-      "jjambbong delivery Ho Chi Minh",
-      "jajangmyeon delivery Saigon",
-      "tangsuyuk delivery District 1",
-      "Korean restaurant delivery near Bui Vien",
-      "Zalo food order Ho Chi Minh"
-    ],
-    intro:
-      "Guests staying near Bui Vien, Ben Thanh, or District 1 hotels often search for Korean food delivery or takeaway. DOYA provides clear contact paths through Zalo, KakaoTalk Open Chat, and phone.",
-    sections: [
-      {
-        heading: "Delivery keywords tourists actually use",
-        body:
-          "High-intent searches include Korean food delivery District 1, jjambbong delivery Ho Chi Minh, jajangmyeon delivery Saigon, and Korean restaurant delivery near Bui Vien."
-      },
-      {
-        heading: "What to send when ordering",
-        body:
-          "Send the menu items, quantity, address, hotel name or nearby landmark, phone number, and preferred time. For reservations, send party size, date, and time."
-      },
-      {
-        heading: "Popular takeaway choices",
-        body:
-          "Jjambbong, jajangmyeon, tangsuyuk, fried mandu, shrimp fried rice, and fried sharing dishes are simple choices for takeaway and delivery questions."
-      }
-    ],
-    cta: "Use the reservation and delivery page to choose Zalo, KakaoTalk, or phone order."
-  },
+  "locale": "en",
+  "slug": "korean-food-delivery-district-1",
+  "title": "Korean Food Delivery in District 1: Order Jjambbong, Jajangmyeon and Tangsuyuk",
+  "description": "How to ask for Korean food delivery, takeaway or reservation from DOYA JJAMBBONG in District 1 through Zalo, KakaoTalk or phone.",
+  "eyebrow": "Delivery District 1",
+  "date": "2026-05-20",
+  "readTime": "3 min",
+  "image": "/images/menu/doya-tangsuyuk.jpg",
+  "imageAlt": "Korean Chinese food delivery District 1 tangsuyuk and jjambbong",
+  "keywords": [
+    "Korean food delivery District 1",
+    "Korean food delivery Ho Chi Minh",
+    "jjambbong delivery Ho Chi Minh",
+    "jajangmyeon delivery Saigon",
+    "tangsuyuk delivery District 1",
+    "Korean restaurant delivery near Bui Vien",
+    "Zalo food order Ho Chi Minh"
+  ],
+  "intro": "Guests staying near Bui Vien, Ben Thanh, or District 1 hotels often search for Korean food delivery or takeaway. DOYA provides clear contact paths through Zalo, KakaoTalk Open Chat, and phone.",
+  "sections": [
+    {
+      "heading": "Confirm your delivery address before choosing a meal",
+      "body": "Send the full street address and hotel or building name when you contact DOYA. Ask whether delivery is available to that address, what the delivery charge is, and when the order could arrive. If you are staying at a hotel, check where you can meet the driver rather than assuming room delivery."
+    },
+    {
+      "heading": "What to send when ordering",
+      "body": "Send the menu items, quantity, address, hotel name or nearby landmark, phone number, and preferred time. For reservations, send party size, date, and time."
+    },
+    {
+      "heading": "Popular takeaway choices",
+      "body": "Jjambbong, jajangmyeon, tangsuyuk, fried mandu, shrimp fried rice, and fried sharing dishes are simple choices for takeaway and delivery questions."
+    }
+  ],
+  "cta": "Use the reservation and delivery page to choose Zalo, KakaoTalk, or phone order.",
+  "relatedLinks": [
+    {
+      "label": "View the current menu",
+      "href": "/en/menu"
+    },
+    {
+      "label": "Contact DOYA about your order",
+      "href": "/en/korean-food-delivery-ho-chi-minh"
+    },
+    {
+      "label": "Restaurant location and contact details",
+      "href": "/en/location-contact"
+    }
+  ]
+},
   {
     locale: "en",
     slug: "best-korean-restaurant-district-1-bui-vien",
