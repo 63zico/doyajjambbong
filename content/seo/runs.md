@@ -63,3 +63,9 @@
 - Reviewed overlapping English delivery articles; chose improvement instead of a competing new topic. Replaced search-keyword commentary in both with practical address, delivery-fee/timing confirmation and hotel handoff guidance. Added English menu/order/location links. Original dates, routes and existing alternate groups preserved.
 - Existing official English delivery page fetched successfully and contact number confirmed. No new delivery service, fee, timing or hotel-room delivery promise added. Existing delivery policy text outside these paragraphs was not independently revalidated.
 - Seven tests, lint, 270-page build passed. Deployment https://573b6251.doya-jjambbong-website.pages.dev succeeded. Both changed public pages, canonical URLs and new paragraph/link presence verified. Search Console remains unconnected; no ranking claim.
+
+## 2026-12-12 — Delivery-guide post-publication checks
+
+- Clean working tree; no duplicate run for today. Content validation passed for 122 posts.
+- Both English delivery articles return successfully, preserve self-canonical URLs, display the December 10 practical-ordering update, and appear in the live blog index and sitemap. Their menu, delivery and location destination pages also return successfully.
+- No content changes, new topic, translation or deployment performed. No fresh source material was established for a new article. Search Console remains unconnected; availability checks do not establish Google indexing or ranking.
