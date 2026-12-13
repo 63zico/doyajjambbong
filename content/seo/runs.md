@@ -69,3 +69,9 @@
 - Clean working tree; no duplicate run for today. Content validation passed for 122 posts.
 - Both English delivery articles return successfully, preserve self-canonical URLs, display the December 10 practical-ordering update, and appear in the live blog index and sitemap. Their menu, delivery and location destination pages also return successfully.
 - No content changes, new topic, translation or deployment performed. No fresh source material was established for a new article. Search Console remains unconnected; availability checks do not establish Google indexing or ranking.
+
+## 2026-12-13 — Sitemap and multilingual discovery checks
+
+- Clean working tree; no earlier entry for today. Content validation passed for all 122 posts.
+- Live sitemap parsed successfully: 263 unique URLs, all on the expected domain. robots.txt references the correct sitemap. All five language blog indexes returned successfully and contain the comparison article.
+- No new article, translation, content edit or deployment. This was a discovery/availability check only, not an indexing or rankings measurement; Search Console remains unconnected.
