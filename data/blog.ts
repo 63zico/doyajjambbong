@@ -703,52 +703,102 @@ export const blogPosts: BlogPost[] = [
       "Muốn ăn spicy noodle hoặc mì cay Hàn Quốc ở Quận 1? Ghé DOYA JJAMBBONG hoặc gọi/Zalo 084 337 7788."
   },
   {
-    locale: "ko",
-    slug: "spicy-noodle-ho-chi-minh-doya-jjambbong-ko",
-    title: "Spicy noodle 검색으로 찾는 호치민 매운 면: 도야짬뽕 1군 가이드",
-    description:
-      "spicy noodle, Korean spicy noodles, 호치민 매운 면, 짬뽕을 찾는 손님에게 도야짬뽕의 해물짬뽕, 소고기짬뽕, 마라짬뽕을 안내합니다.",
-    eyebrow: "Spicy noodle",
-    date: spicyNoodleClusterDate,
-    readTime: "5분",
-    image: "/images/menu/doya-seafood-jjambbong.jpg",
-    imageAlt: "호치민 spicy noodle 도야짬뽕 매운 해물짬뽕",
-    gallery: [
-      { src: "/images/menu/doya-classic-jjambbong.jpg", alt: "도야 기본 짬뽕 spicy noodle" },
-      { src: "/images/menu/doya-beef-jjambbong.jpg", alt: "도야 소고기짬뽕 매운 면" },
-      { src: "/images/menu/doya-spicy-pork-jjambbong.jpg", alt: "도야 마라짬뽕 매운 국물면" },
-      { src: "/images/store/doya-district-1-exterior-sunset.png", alt: "호치민 1군 도야짬뽕 매장" }
-    ],
-    alternateGroup: "spicy-noodle-ho-chi-minh",
-    keywords: [
-      "spicy noodle",
-      "호치민 매운 면",
-      "호치민 짬뽕",
-      "호치민 1군 짬뽕",
-      "Korean spicy noodles",
-      "spicy seafood noodles",
-      "jjambbong Ho Chi Minh",
-      "champong District 1",
-      "도야짬뽕"
-    ],
-    intro:
-      "외국인이 호치민에서 spicy noodle을 검색하면 매운 라면만 찾는 것이 아니라, 뜨거운 국물, 면, 해산물, 채소, 진한 맛이 있는 한 그릇을 기대하는 경우가 많습니다. 도야짬뽕은 77i Bùi Thị Xuân, District 1에서 한국식 중화요리 짬뽕을 중심으로 다양한 매운 면 메뉴를 제공합니다.",
-    sections: [
-      { heading: "Spicy noodle 검색어와 짬뽕", body: "spicy noodle, Korean spicy noodles, spicy seafood noodles는 도야짬뽕의 짬뽕 메뉴와 잘 맞는 검색어입니다. 한국식 짬뽕은 빨간 국물, 면, 해산물, 채소가 들어간 매운 국물면입니다." },
-      { heading: "대표 메뉴 선택", body: "처음이라면 해물짬뽕이나 기본 도야짬뽕을 고르면 좋습니다. 고기 맛을 원하면 소고기짬뽕, 더 강한 매운맛과 마라 느낌을 원하면 마라짬뽕을 선택할 수 있습니다." },
-      { heading: "부이비엔과 벤탄시장 근처", body: "도야짬뽕은 호치민 1군 중심에 있어 부이비엔, 팜응우라오, 벤탄시장, 호텔가에서 이동하기 좋습니다. spicy noodle District 1 검색 의도와 위치가 잘 맞습니다." },
-      { heading: "매운 메뉴와 안 매운 메뉴 조합", body: "일행 중 매운 음식을 못 먹는 사람이 있다면 짜장면, 볶음밥, 탕수육, 군만두와 함께 주문하면 좋습니다." },
-      { heading: "포장과 배달 문의", body: "전화 또는 Zalo 084 337 7788로 포장, 배달, 매장 이용 가능 여부를 확인할 수 있습니다. 매장 반경 약 5km 이내 무료 배달 가능 여부도 문의할 수 있습니다." }
-    ],
-    faq: [
-      { question: "도야짬뽕의 spicy noodle은 어떤 메뉴인가요?", answer: "대표적으로 기본 짬뽕, 해물짬뽕, 소고기짬뽕, 마라짬뽕 같은 매운 국물면 메뉴입니다." },
-      { question: "호치민 1군에서 가까운가요?", answer: "네. 도야짬뽕은 77i Bùi Thị Xuân, District 1에 있습니다." },
-      { question: "맵지 않은 메뉴도 있나요?", answer: "짜장면, 볶음밥, 탕수육, 군만두처럼 비교적 편하게 먹을 수 있는 메뉴가 있습니다." },
-      { question: "배달도 가능한가요?", answer: "전화 또는 Zalo 084 337 7788로 문의하면 됩니다." }
-    ],
-    cta:
-      "호치민에서 spicy noodle 또는 매운 짬뽕을 찾고 있다면 도야짬뽕 1군 매장을 확인해보세요."
-  },
+  "locale": "ko",
+  "slug": "spicy-noodle-ho-chi-minh-doya-jjambbong-ko",
+  "title": "호치민 매운 면 고르기: 도야짬뽕 메뉴와 주문 전 확인할 점",
+  "description": "호치민 1군에서 매운 국물면을 찾는 분을 위한 도야짬뽕 안내. 메뉴 사진을 보고 고르는 방법, 일행의 맵기 취향, 위치와 주문 문의를 확인하세요.",
+  "eyebrow": "Spicy noodle",
+  "date": "2026-07-29",
+  "readTime": "5분",
+  "image": "/images/menu/doya-seafood-jjambbong.jpg",
+  "imageAlt": "호치민 spicy noodle 도야짬뽕 매운 해물짬뽕",
+  "gallery": [
+    {
+      "src": "/images/menu/doya-classic-jjambbong.jpg",
+      "alt": "도야 기본 짬뽕 spicy noodle"
+    },
+    {
+      "src": "/images/menu/doya-beef-jjambbong.jpg",
+      "alt": "도야 소고기짬뽕 매운 면"
+    },
+    {
+      "src": "/images/menu/doya-spicy-pork-jjambbong.jpg",
+      "alt": "도야 마라짬뽕 매운 국물면"
+    },
+    {
+      "src": "/images/store/doya-district-1-exterior-sunset.png",
+      "alt": "호치민 1군 도야짬뽕 매장"
+    }
+  ],
+  "alternateGroup": "spicy-noodle-ho-chi-minh",
+  "keywords": [
+    "spicy noodle",
+    "호치민 매운 면",
+    "호치민 짬뽕",
+    "호치민 1군 짬뽕",
+    "Korean spicy noodles",
+    "spicy seafood noodles",
+    "jjambbong Ho Chi Minh",
+    "champong District 1",
+    "도야짬뽕"
+  ],
+  "intro": "호치민에서 매운 국물면이 생각난다면 메뉴 사진과 재료 설명부터 살펴보세요. 도야짬뽕은 1군의 한국식 중화요리 매장입니다. 같은 짬뽕 메뉴라도 원하는 재료와 일행의 매운맛 취향을 먼저 정하면 주문하기 편합니다.",
+  "sections": [
+    {
+      "heading": "매운 면을 고를 때 확인할 두 가지",
+      "body": "국물이 있는 면을 원하는지, 어떤 재료를 먹고 싶은지 먼저 생각해보세요. 영어 메뉴에서 spicy noodles라는 표현만 보고 주문하기보다 실제 음식 사진과 메뉴 이름을 함께 확인하는 것이 좋습니다."
+    },
+    {
+      "heading": "대표 메뉴 선택",
+      "body": "처음이라면 해물짬뽕이나 기본 도야짬뽕을 고르면 좋습니다. 고기 맛을 원하면 소고기짬뽕, 더 강한 매운맛과 마라 느낌을 원하면 마라짬뽕을 선택할 수 있습니다."
+    },
+    {
+      "heading": "출발 전 정확한 주소 확인",
+      "body": "도야짬뽕 주소는 77I Bùi Thị Xuân, 호치민 1군입니다. 부이비엔이나 벤탄시장 부근에서 출발할 때도 위치 페이지의 지도로 경로를 확인하세요. 이동 시간은 출발 지점과 교통 상황에 따라 달라집니다."
+    },
+    {
+      "heading": "매운 메뉴와 안 매운 메뉴 조합",
+      "body": "일행 중 매운 음식을 못 먹는 사람이 있다면 짜장면, 볶음밥, 탕수육, 군만두와 함께 주문하면 좋습니다."
+    },
+    {
+      "heading": "포장과 배달 문의",
+      "body": "전화 또는 Zalo 084 337 7788로 주문 가능한 메뉴와 포장·배달 여부를 문의하세요. 배달을 원하면 받을 주소와 메뉴, 수량을 전달하고 배달비와 예상 시간을 확인하세요."
+    }
+  ],
+  "faq": [
+    {
+      "question": "도야짬뽕의 spicy noodle은 어떤 메뉴인가요?",
+      "answer": "대표적으로 기본 짬뽕, 해물짬뽕, 소고기짬뽕, 마라짬뽕 같은 매운 국물면 메뉴입니다."
+    },
+    {
+      "question": "호치민 1군에서 가까운가요?",
+      "answer": "네. 도야짬뽕은 77i Bùi Thị Xuân, District 1에 있습니다."
+    },
+    {
+      "question": "맵지 않은 메뉴도 있나요?",
+      "answer": "짜장면, 볶음밥, 탕수육, 군만두처럼 비교적 편하게 먹을 수 있는 메뉴가 있습니다."
+    },
+    {
+      "question": "배달도 가능한가요?",
+      "answer": "전화 또는 Zalo 084 337 7788로 문의하면 됩니다."
+    }
+  ],
+  "cta": "호치민에서 spicy noodle 또는 매운 짬뽕을 찾고 있다면 도야짬뽕 1군 매장을 확인해보세요.",
+  "relatedLinks": [
+    {
+      "label": "한국어 전체 메뉴",
+      "href": "/ko/menu"
+    },
+    {
+      "label": "해물짬뽕 메뉴",
+      "href": "/ko/menu/seafood-jjambbong-champong"
+    },
+    {
+      "label": "위치·연락처",
+      "href": "/ko/location-contact"
+    }
+  ]
+},
   {
     locale: "zh",
     slug: "spicy-noodle-hu-zhi-ming-doya-jjambbong",

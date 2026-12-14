@@ -75,3 +75,10 @@
 - Clean working tree; no earlier entry for today. Content validation passed for all 122 posts.
 - Live sitemap parsed successfully: 263 unique URLs, all on the expected domain. robots.txt references the correct sitemap. All five language blog indexes returned successfully and contain the comparison article.
 - No new article, translation, content edit or deployment. This was a discovery/availability check only, not an indexing or rankings measurement; Search Console remains unconnected.
+
+## 2026-12-14 — Korean spicy-noodle guide cleanup
+
+- Reviewed existing Korean topic inventory and spicy-noodle article. Improved that URL rather than adding an overlapping subject; no new topic published.
+- Replaced SEO-facing introduction and search-keyword paragraphs with practical food-choice/location guidance, removed speculative free-delivery wording, and added Korean menu/seafood-noodle/contact links. Original date and alternate group preserved.
+- Current Korean menu fetched successfully. No new price, hours, availability or ranking claims introduced; unchanged menu descriptions were not a full ingredient audit.
+- Seven tests, lint, 270-page build passed. Deployment https://525af567.doya-jjambbong-website.pages.dev succeeded. Public updated title and menu-link presence verified; publisher verified existing automated articles. Search Console remains unconnected.
