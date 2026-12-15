@@ -82,3 +82,9 @@
 - Replaced SEO-facing introduction and search-keyword paragraphs with practical food-choice/location guidance, removed speculative free-delivery wording, and added Korean menu/seafood-noodle/contact links. Original date and alternate group preserved.
 - Current Korean menu fetched successfully. No new price, hours, availability or ranking claims introduced; unchanged menu descriptions were not a full ingredient audit.
 - Seven tests, lint, 270-page build passed. Deployment https://525af567.doya-jjambbong-website.pages.dev succeeded. Public updated title and menu-link presence verified; publisher verified existing automated articles. Search Console remains unconnected.
+
+## 2026-12-15 — Korean guide post-publication verification
+
+- Clean working tree; no duplicate run. Content validation passed for 122 posts.
+- Verified December 14 Korean spicy-noodle guide update on public domain, self-canonical, Korean blog index and sitemap inclusion. All three linked destinations (menu, seafood jjambbong and location) returned successfully.
+- No new content, translations, date changes or deployment today. Search Console remains unconnected; no ranking or indexing conclusion follows from these HTTP checks.
