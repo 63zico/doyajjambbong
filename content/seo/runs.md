@@ -88,3 +88,12 @@
 - Clean working tree; no duplicate run. Content validation passed for 122 posts.
 - Verified December 14 Korean spicy-noodle guide update on public domain, self-canonical, Korean blog index and sitemap inclusion. All three linked destinations (menu, seafood jjambbong and location) returned successfully.
 - No new content, translations, date changes or deployment today. Search Console remains unconnected; no ranking or indexing conclusion follows from these HTTP checks.
+
+## 2026-12-17 — New rice-dish comparison in five languages
+
+- Clean working tree and no duplicate run. Thursday publication: one new topic, five language pages (vi/ko/en/zh/ja); one new topic within the last seven local dates, within both limits.
+- Reviewed the 122-post inventory, existing mentions in tourist/delivery/restaurant guides and menu/landing content. Chose a distinct comparison of shrimp fried rice with bulgogi japchae rice: fried rice with shrimp/egg/vegetables and jajang sauce versus rice with beef bulgogi/glass noodles/vegetables. Existing articles only mention these as options; no dedicated comparison existed.
+- Reconfirmed descriptions on live English and Vietnamese menus against data/menu.ts. Reviewed all five versions for matching ingredients, natural wording, local links and ordering caveats. No price, portion count, availability, ingredient-adjustment guarantee or ranking claim added. Original articles and dates retained.
+- Content validation passed for 127 posts, seven tests and lint passed, 275 static pages built. Deployment: https://be1e9139.doya-jjambbong-website.pages.dev . Previous verified deployment: https://525af567.doya-jjambbong-website.pages.dev . Existing project/branch alias retained; no DNS, proxy or cloud-runtime changes.
+- All five public /{locale}/blog/shrimp-fried-rice-vs-bulgogi-japchae-rice pages verified with self-canonical, reciprocal five-language alternates, live Vietnamese x-default, locale blog-index inclusion, sitemap inclusion and both menu/contact link destinations. JPEG verified; sitemap contains 268 unique URLs.
+- Search Console remains unconnected; Google indexing, impressions, clicks and rankings were not measured. Public menu evidence is not a kitchen ingredient audit.

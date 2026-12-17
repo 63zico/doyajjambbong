@@ -113,5 +113,115 @@
     ],
     "audienceReason": "Menu comparison useful to all five language audiences; translations preserve the same choices and cautions.",
     "translationReviewed": true
+  },
+  {
+    "key": "vi/shrimp-fried-rice-vs-bulgogi-japchae-rice",
+    "intent": "compare-shrimp-fried-rice-bulgogi-japchae",
+    "novelty": "Reviewed 122-post inventory, all mentions of the two dish names, related tourist, delivery and restaurant guides, and menu/landing content. Existing articles mention rice only as an option; none compares fried rice with the rice-plus-glass-noodle composition of bulgogi japchae rice. Menu lists items separately; this article addresses choosing between these two mains.",
+    "status": "verified",
+    "verifiedAt": "2026-12-17",
+    "sources": [
+      "data/menu.ts: Bulgogi Japchae Rice and Shrimp Fried Rice",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions verified on public pages; not a kitchen audit. No fixed prices, servings, availability, ingredient-adjustment guarantee, dietary safety or search-performance claim.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ko/shrimp-fried-rice-vs-bulgogi-japchae-rice",
+    "intent": "compare-shrimp-fried-rice-bulgogi-japchae",
+    "novelty": "Reviewed 122-post inventory, all mentions of the two dish names, related tourist, delivery and restaurant guides, and menu/landing content. Existing articles mention rice only as an option; none compares fried rice with the rice-plus-glass-noodle composition of bulgogi japchae rice. Menu lists items separately; this article addresses choosing between these two mains.",
+    "status": "verified",
+    "verifiedAt": "2026-12-17",
+    "sources": [
+      "data/menu.ts: Bulgogi Japchae Rice and Shrimp Fried Rice",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions verified on public pages; not a kitchen audit. No fixed prices, servings, availability, ingredient-adjustment guarantee, dietary safety or search-performance claim.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "en/shrimp-fried-rice-vs-bulgogi-japchae-rice",
+    "intent": "compare-shrimp-fried-rice-bulgogi-japchae",
+    "novelty": "Reviewed 122-post inventory, all mentions of the two dish names, related tourist, delivery and restaurant guides, and menu/landing content. Existing articles mention rice only as an option; none compares fried rice with the rice-plus-glass-noodle composition of bulgogi japchae rice. Menu lists items separately; this article addresses choosing between these two mains.",
+    "status": "verified",
+    "verifiedAt": "2026-12-17",
+    "sources": [
+      "data/menu.ts: Bulgogi Japchae Rice and Shrimp Fried Rice",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions verified on public pages; not a kitchen audit. No fixed prices, servings, availability, ingredient-adjustment guarantee, dietary safety or search-performance claim.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "zh/shrimp-fried-rice-vs-bulgogi-japchae-rice",
+    "intent": "compare-shrimp-fried-rice-bulgogi-japchae",
+    "novelty": "Reviewed 122-post inventory, all mentions of the two dish names, related tourist, delivery and restaurant guides, and menu/landing content. Existing articles mention rice only as an option; none compares fried rice with the rice-plus-glass-noodle composition of bulgogi japchae rice. Menu lists items separately; this article addresses choosing between these two mains.",
+    "status": "verified",
+    "verifiedAt": "2026-12-17",
+    "sources": [
+      "data/menu.ts: Bulgogi Japchae Rice and Shrimp Fried Rice",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions verified on public pages; not a kitchen audit. No fixed prices, servings, availability, ingredient-adjustment guarantee, dietary safety or search-performance claim.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ja/shrimp-fried-rice-vs-bulgogi-japchae-rice",
+    "intent": "compare-shrimp-fried-rice-bulgogi-japchae",
+    "novelty": "Reviewed 122-post inventory, all mentions of the two dish names, related tourist, delivery and restaurant guides, and menu/landing content. Existing articles mention rice only as an option; none compares fried rice with the rice-plus-glass-noodle composition of bulgogi japchae rice. Menu lists items separately; this article addresses choosing between these two mains.",
+    "status": "verified",
+    "verifiedAt": "2026-12-17",
+    "sources": [
+      "data/menu.ts: Bulgogi Japchae Rice and Shrimp Fried Rice",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions verified on public pages; not a kitchen audit. No fixed prices, servings, availability, ingredient-adjustment guarantee, dietary safety or search-performance claim.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
+    "translationReviewed": true
   }
 ]
