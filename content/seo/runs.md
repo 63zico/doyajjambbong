@@ -97,3 +97,9 @@
 - Content validation passed for 127 posts, seven tests and lint passed, 275 static pages built. Deployment: https://be1e9139.doya-jjambbong-website.pages.dev . Previous verified deployment: https://525af567.doya-jjambbong-website.pages.dev . Existing project/branch alias retained; no DNS, proxy or cloud-runtime changes.
 - All five public /{locale}/blog/shrimp-fried-rice-vs-bulgogi-japchae-rice pages verified with self-canonical, reciprocal five-language alternates, live Vietnamese x-default, locale blog-index inclusion, sitemap inclusion and both menu/contact link destinations. JPEG verified; sitemap contains 268 unique URLs.
 - Search Console remains unconnected; Google indexing, impressions, clicks and rankings were not measured. Public menu evidence is not a kitchen ingredient audit.
+
+## 2026-12-18 — Rice comparison post-publication verification
+
+- Clean working tree and no duplicate run. Friday maintenance check after yesterday's one-topic, five-language publication; no new content or deployment warranted by this check.
+- Content validation passed for 127 posts. All five live rice-comparison pages passed self-canonical, reciprocal language alternates, Vietnamese x-default, localized blog-index and sitemap inclusion checks. Both menu/contact destinations in each language returned successfully; article JPEG verified. Sitemap remains at 268 unique URLs.
+- No new topic, translation, content edit or publication-date change. Search Console remains unconnected; these availability checks do not establish Google indexing or ranking.
