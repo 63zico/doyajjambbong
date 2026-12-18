@@ -9,8 +9,14 @@ export const site = {
   phone: "0843377788",
   email: "mokpofnb@gmail.com",
   priceRange: "$$",
-  openingHours: "Mo-Su 10:30-03:30",
-  openingHoursText: "Daily 10:30 AM - 3:30 AM",
+  openingHours: ["Mo 00:00-21:30", "Tu 10:30-00:00", "We-Su 00:00-23:59"],
+  openingHoursText: {
+    vi: "Thứ Hai 00:00–21:30 · Thứ Ba 10:30–24:00 · Thứ Tư–Chủ Nhật 24/24",
+    ko: "월요일 00:00~21:30 · 화요일 10:30~24:00 · 수~일 24시간",
+    en: "Mon 00:00–21:30 · Tue 10:30–24:00 · Wed–Sun 24 hours",
+    zh: "周一 00:00–21:30 · 周二 10:30–24:00 · 周三至周日 24小时",
+    ja: "月曜 00:00〜21:30・火曜 10:30〜24:00・水〜日曜 24時間"
+  },
   mapEmbed:
     "https://www.google.com/maps?q=77I%20Bui%20Thi%20Xuan%20Ben%20Thanh%20District%201%20Ho%20Chi%20Minh%20DOYA%20JJAMBBONG&output=embed",
   links: {

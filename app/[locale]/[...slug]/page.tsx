@@ -8,6 +8,7 @@ import { SpiceGuide, StickyCta, TrustStrip, WhyDoya } from "@/components/Convers
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
+import { VisitGuide } from "@/components/VisitGuide";
 import { MapBlock } from "@/components/MapBlock";
 import { MenuCard } from "@/components/MenuCard";
 import { blogPath } from "@/data/blog";
@@ -127,6 +128,7 @@ function HomePage({ locale }: { locale: Locale }) {
       </section>
       <RecommendedOrderSection locale={locale} />
       {locale === "vi" ? <MiTuongDenLinkBand locale={locale} /> : null}
+      <VisitGuide locale={locale} />
       <WhyDoya locale={locale} />
       <SpiceGuide locale={locale} />
       <TrustStrip locale={locale} />
@@ -140,7 +142,7 @@ function HomePage({ locale }: { locale: Locale }) {
 function heroActionCopy(locale: Locale) {
   if (locale === "ko") {
     return [
-      { label: "오늘 영업", value: "10:30 - 03:30", href: localizedPath(locale, "location-contact") },
+      { label: "영업시간", value: site.openingHoursText[locale], href: localizedPath(locale, "location-contact") },
       { label: "위치", value: "벤탄 · 부이비엔 근처 1군", href: site.links.googleMaps },
       { label: "전화", value: site.phone, href: `tel:${site.phone}` },
       { label: "예약/배달", value: "Zalo · 카카오톡 문의", href: localizedPath(locale, "korean-food-delivery-ho-chi-minh") }
@@ -149,7 +151,7 @@ function heroActionCopy(locale: Locale) {
 
   if (locale === "vi") {
     return [
-      { label: "Mở cửa hôm nay", value: "10:30 - 03:30", href: localizedPath(locale, "location-contact") },
+      { label: "Giờ mở cửa", value: site.openingHoursText[locale], href: localizedPath(locale, "location-contact") },
       { label: "Vị trí", value: "Quận 1 · gần Bến Thành", href: site.links.googleMaps },
       { label: "Gọi ngay", value: site.phone, href: `tel:${site.phone}` },
       { label: "Đặt bàn/giao hàng", value: "Zalo · KakaoTalk", href: localizedPath(locale, "korean-food-delivery-ho-chi-minh") }
@@ -157,7 +159,7 @@ function heroActionCopy(locale: Locale) {
   }
 
   return [
-    { label: "Open today", value: "10:30 - 03:30", href: localizedPath(locale, "location-contact") },
+    { label: "Opening hours", value: site.openingHoursText[locale], href: localizedPath(locale, "location-contact") },
     { label: "Location", value: "District 1 · near Ben Thanh", href: site.links.googleMaps },
     { label: "Call", value: site.phone, href: `tel:${site.phone}` },
     { label: "Reserve/order", value: "Zalo · KakaoTalk", href: localizedPath(locale, "korean-food-delivery-ho-chi-minh") }
@@ -1231,19 +1233,5 @@ function FaqSection({ locale }: { locale: Locale }) {
 }
 
 function ReviewsSection({ locale }: { locale: Locale }) {
-  const reviews = uiCopy[locale].reviews;
-  return (
-    <section className="bg-bone">
-      <div className="mx-auto max-w-7xl px-4 py-14">
-        <div className="grid gap-5 md:grid-cols-3">
-          {reviews.map((review) => (
-            <article key={review} className="rounded-lg border border-ink/10 bg-white p-6">
-              <p className="text-3xl font-black text-chili">5.0</p>
-              <p className="mt-4 leading-7 text-ink/70">{review}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+  return <VisitGuide locale={locale} reviewOnly />;
 }

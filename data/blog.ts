@@ -53,7 +53,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ho-chi-minh-karaoke-after-hangover-jjambbong-district-1",
     title: "호치민 가라오케 이후 가기 좋은 해장집: 1군 도야짬뽕 야식 가이드",
     description:
-      "호치민 가라오케 후 해장, 야식, 뜨거운 국물, 짬뽕을 찾는 분들을 위한 1군 해장 맛집 가이드. 도야짬뽕은 새벽 03:30까지 운영하며 짬뽕, 짜장면, 탕수육을 제공합니다.",
+      `호치민 가라오케 후 해장, 야식, 뜨거운 국물, 짬뽕을 찾는 분들을 위한 1군 해장 맛집 가이드. 도야짬뽕은 ${site.openingHoursText.ko} 운영하며 짬뽕, 짜장면, 탕수육을 제공합니다.`,
     eyebrow: "호치민 가라오케 후 해장",
     date: karaokeAfterHangoverFoodDate,
     readTime: "5분",
@@ -99,7 +99,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "4. 새벽까지 운영하는 늦은 식사 선택지",
         body:
-          "사이트 최신 매장 정보 기준 도야짬뽕은 10:30부터 새벽 03:30까지 운영합니다. 늦은 시간 방문 전에는 전화 또는 Zalo 084 337 7788로 좌석과 주문 가능 여부를 확인하면 더 편합니다."
+          `사이트 최신 매장 정보 기준 도야짬뽕은 ${site.openingHoursText.ko} 운영합니다. 늦은 시간 방문 전에는 전화 또는 Zalo 084 337 7788로 좌석과 주문 가능 여부를 확인하면 더 편합니다.`
       },
       {
         heading: "5. 포장과 배달 문의도 가능합니다",
@@ -116,7 +116,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "도야짬뽕은 몇 시까지 하나요?",
         answer:
-          "사이트 최신 정보 기준 10:30부터 새벽 03:30까지 운영합니다. 늦은 시간에는 전화 또는 Zalo 084 337 7788로 확인하는 것이 좋습니다."
+          `사이트 최신 정보 기준 ${site.openingHoursText.ko} 운영합니다. 늦은 시간에는 전화 또는 Zalo 084 337 7788로 확인하는 것이 좋습니다.`
       },
       {
         question: "부이비엔이나 1군 호텔가에서 가까운가요?",
@@ -181,9 +181,9 @@ export const blogPosts: BlogPost[] = [
           "Vị trí Quận 1 giúp DOYA phù hợp với các tìm kiếm như ăn sau karaoke Quận 1, ăn khuya gần Bùi Viện, món Hàn gần Bến Thành hoặc quán ăn khuya Hồ Chí Minh."
       },
       {
-        heading: "4. Mở đến 03:30",
+        heading: `4. ${site.openingHoursText.vi}`,
         body:
-          "Theo thông tin mới nhất trên website, DOYA mở từ 10:30 đến 03:30. Nếu đến muộn, bạn nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận bàn và món còn phục vụ."
+          `Theo thông tin mới nhất trên website, DOYA mở cửa ${site.openingHoursText.vi}. Nếu đến muộn, bạn nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận bàn và món còn phục vụ.`
       },
       {
         heading: "5. Có thể hỏi takeaway và giao hàng",
@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "DOYA mở đến mấy giờ?",
         answer:
-          "Theo thông tin trên website, DOYA mở từ 10:30 đến 03:30. Nên gọi hoặc nhắn Zalo 084 337 7788 khi đến muộn."
+          `Theo thông tin trên website, DOYA mở cửa ${site.openingHoursText.vi}. Nên gọi hoặc nhắn Zalo 084 337 7788 khi đến muộn.`
       },
       {
         question: "DOYA có gần Bùi Viện không?",
@@ -265,9 +265,9 @@ export const blogPosts: BlogPost[] = [
           "DOYA is in District 1, convenient from Bui Vien, Pham Ngu Lao, Ben Thanh Market, and central hotels. That makes it relevant for after karaoke food Ho Chi Minh, late-night Korean food, and Korean food near Bui Vien searches."
       },
       {
-        heading: "4. Open until 03:30",
+        heading: `4. ${site.openingHoursText.en}`,
         body:
-          "Based on the latest site information, DOYA is open from 10:30 to 03:30. If you plan to arrive late, call or message Zalo 084 337 7788 to confirm seats and menu availability."
+          `Based on the latest site information, DOYA is open ${site.openingHoursText.en}. If you plan to arrive late, call or message Zalo 084 337 7788 to confirm seats and menu availability.`
       },
       {
         heading: "5. Takeaway and delivery questions",
@@ -289,7 +289,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is DOYA open late?",
         answer:
-          "The latest site information says DOYA is open from 10:30 to 03:30. Call or message Zalo 084 337 7788 before a very late visit."
+          `The latest site information says DOYA is open ${site.openingHoursText.en}. Call or message Zalo 084 337 7788 before a very late visit.`
       },
       {
         question: "Can I order delivery after karaoke?",
@@ -349,9 +349,9 @@ export const blogPosts: BlogPost[] = [
           "DOYA 位于第1郡，方便从 Bui Vien、Pham Ngu Lao、Ben Thanh 和市中心酒店前往。对于胡志明KTV后吃什么、第1郡夜宵、胡志明韩国夜宵等搜索词，位置和菜单都很直接。"
       },
       {
-        heading: "4. 营业到凌晨03:30",
+        heading: `4. ${site.openingHoursText.zh}`,
         body:
-          "根据网站最新信息，DOYA 营业时间为 10:30 到凌晨 03:30。很晚到店前，建议通过电话或 Zalo 084 337 7788 确认座位和菜单。"
+          `根据网站最新信息，DOYA 营业时间为 ${site.openingHoursText.zh}。很晚到店前，建议通过电话或 Zalo 084 337 7788 确认座位和菜单。`
       },
       {
         heading: "5. 可咨询外带和配送",
@@ -373,7 +373,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "DOYA 营业到几点？",
         answer:
-          "网站最新信息显示营业时间为 10:30 到凌晨 03:30。晚到建议先电话或 Zalo 084 337 7788 确认。"
+          `网站最新信息显示营业时间为 ${site.openingHoursText.zh}。晚到建议先电话或 Zalo 084 337 7788 确认。`
       },
       {
         question: "KTV后可以叫外卖吗？",
@@ -433,9 +433,9 @@ export const blogPosts: BlogPost[] = [
           "DOYA はブイビエン、ファングーラオ、ベンタイン市場、中心部ホテルからアクセスしやすい場所にあります。ホーチミン 夜食、1区 韓国料理、カラオケ後 食事の検索意図と相性が良い立地です。"
       },
       {
-        heading: "4. 深夜03:30まで営業",
+        heading: `4. ${site.openingHoursText.ja}営業`,
         body:
-          "サイトの最新情報では、営業時間は10:30から深夜03:30までです。遅い時間に来店する場合は、電話または Zalo 084 337 7788 で確認すると安心です。"
+          `サイトの最新情報では、営業時間は${site.openingHoursText.ja}です。遅い時間に来店する場合は、電話または Zalo 084 337 7788 で確認すると安心です。`
       },
       {
         heading: "5. 持ち帰り・配達の相談も可能",
@@ -457,7 +457,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "深夜も営業していますか？",
         answer:
-          "サイトの最新情報では10:30から深夜03:30まで営業しています。遅い時間は電話または Zalo 084 337 7788 で確認してください。"
+          `サイトの最新情報では${site.openingHoursText.ja}営業しています。遅い時間は電話または Zalo 084 337 7788 で確認してください。`
       },
       {
         question: "配達できますか？",
@@ -896,12 +896,12 @@ export const blogPosts: BlogPost[] = [
     slug: "khuya-an-gi-quan-1-doya-jjambbong",
     title: "Khuya ăn gì ở Quận 1? Gợi ý món nóng, mì cay và món Hàn-Trung tại DOYA",
     description:
-      "Khuya ăn gì ở Sài Gòn, Quận 1, gần Bùi Viện hoặc Bến Thành? DOYA JJAMBBONG gợi ý mì cay Hàn Quốc, mì tương đen, tangsuyuk, mandu và món nóng mở đến 03:30.",
+      `Khuya ăn gì ở Sài Gòn, Quận 1, gần Bùi Viện hoặc Bến Thành? DOYA JJAMBBONG gợi ý mì cay Hàn Quốc, mì tương đen, tangsuyuk, mandu và món nóng. Giờ mở cửa: ${site.openingHoursText.vi}.`,
     eyebrow: "Khuya ăn gì",
     date: lateNightWhatToEatVietnameseDate,
     readTime: "5 phút",
     image: "/images/store/doya-district-1-neon-night.png",
-    imageAlt: "Khuya ăn gì ở Quận 1 tại DOYA JJAMBBONG mở cửa đến 03:30",
+    imageAlt: `Khuya ăn gì ở Quận 1 tại DOYA JJAMBBONG mở cửa ${site.openingHoursText.vi}`,
     gallery: [
       { src: "/images/menu/doya-seafood-jjambbong.jpg", alt: "Mì cay Hàn Quốc ăn khuya ở Quận 1" },
       { src: "/images/menu/doya-jajangmyeon.jpg", alt: "Mì tương đen Hàn Quốc cho bữa ăn khuya không cay" },
@@ -947,7 +947,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "5. Chọn quán còn mở và dễ liên hệ",
         body:
-          "DOYA JJAMBBONG mở cửa từ 10:30 đến 03:30, phù hợp cho bữa trưa, bữa tối và ăn khuya tại Quận 1. Trước khi đến muộn hoặc muốn đặt món, bạn nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận bàn, món và giao hàng."
+          `DOYA JJAMBBONG mở cửa ${site.openingHoursText.vi}, phù hợp cho bữa trưa, bữa tối và ăn khuya tại Quận 1. Trước khi đến muộn hoặc muốn đặt món, bạn nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận bàn, món và giao hàng.`
       },
       {
         heading: "Ăn khuya gần Bùi Viện, Bến Thành và khách sạn trung tâm",
@@ -963,7 +963,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "DOYA JJAMBBONG mở đến mấy giờ?",
-        answer: "DOYA JJAMBBONG mở cửa từ 10:30 đến 03:30. Nếu đến muộn, nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận trước."
+        answer: `DOYA JJAMBBONG mở cửa ${site.openingHoursText.vi}. Nếu đến muộn, nên gọi hoặc nhắn Zalo 084 337 7788 để xác nhận trước.`
       },
       {
         question: "DOYA có gần Bùi Viện không?",
@@ -3680,7 +3680,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Good for late arrivals and late departures",
         body:
-          "DOYA is open daily from 10:30 AM to 3:30 AM, so it can work for late meals, after-drinks food, and travelers with awkward check-in or flight times. For luggage storage, always confirm the current availability directly with the restaurant."
+          `DOYA is open ${site.openingHoursText.en}, so it can work for late meals, after-drinks food, and travelers with awkward check-in or flight times. For luggage storage, always confirm the current availability directly with the restaurant.`
       }
     ],
     cta:
@@ -3738,9 +3738,9 @@ export const blogPosts: BlogPost[] = [
           "짐보관만 검색하다 보면 식사 동선이 애매해질 수 있습니다. 도야짬뽕에서는 짬뽕, 짜장면, 탕수육, 한국식 중식 메뉴를 먹고, 직원에게 짐 관련 안내를 받은 뒤 벤탄시장, 부이비엔, 공항 이동 동선으로 이어가기 좋습니다."
       },
       {
-        heading: "새벽 03:30까지 영업",
+        heading: `${site.openingHoursText.ko} 영업`,
         body:
-          "도야짬뽕은 매일 10:30부터 새벽 03:30까지 운영합니다. 늦은 체크인, 늦은 비행기, 부이비엔 방문 전후 식사에도 맞기 때문에 호치민 1군에서 짐보관과 식사를 함께 고려하는 여행자에게 실용적인 선택지가 될 수 있습니다."
+          `도야짬뽕은 ${site.openingHoursText.ko} 운영합니다. 늦은 체크인, 늦은 비행기, 부이비엔 방문 전후 식사에도 맞기 때문에 호치민 1군에서 짐보관과 식사를 함께 고려하는 여행자에게 실용적인 선택지가 될 수 있습니다.`
       }
     ],
     cta:
@@ -3798,9 +3798,9 @@ export const blogPosts: BlogPost[] = [
           "游客不一定要先找独立寄存柜再吃饭。可以在 DOYA 品尝 jjambbong 辣海鲜面、韩式炸酱面、糖醋肉等韩式中餐，再根据店员说明安排下一段去滨城市场、Bui Vien 或机场的路线。"
       },
       {
-        heading: "营业到凌晨 03:30",
+        heading: `${site.openingHoursText.zh}`,
         body:
-          "DOYA 每天 10:30 至凌晨 03:30 营业，适合午餐、晚餐、夜宵和晚班飞机前后的用餐安排。关于行李寄存，请以当天店内实际可用空间和员工回复为准。"
+          `DOYA ${site.openingHoursText.zh} 营业，适合午餐、晚餐、夜宵和晚班飞机前后的用餐安排。关于行李寄存，请以当天店内实际可用空间和员工回复为准。`
       }
     ],
     cta:
@@ -3858,9 +3858,9 @@ export const blogPosts: BlogPost[] = [
           "ロッカーだけを探すより、食事の予定と合わせると移動が楽になります。DOYA ではチャンポン、ジャージャー麺、タンスユクなどを食べてから、ベンタイン市場、ブイビエン、空港方面へ移動しやすいです。"
       },
       {
-        heading: "深夜 03:30 まで営業",
+        heading: `${site.openingHoursText.ja}営業`,
         body:
-          "DOYA は毎日 10:30 から深夜 03:30 まで営業しています。遅いチェックイン、夜便、ブイビエン前後の食事にも合わせやすいですが、荷物預かりは当日の店内状況とスタッフの案内を必ず確認してください。"
+          `DOYA は${site.openingHoursText.ja}営業しています。遅いチェックイン、夜便、ブイビエン前後の食事にも合わせやすいですが、荷物預かりは当日の店内状況とスタッフの案内を必ず確認してください。`
       }
     ],
     cta:
@@ -4637,7 +4637,7 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "호치민 야식으로 좋은 도야짬뽕 기본 짬뽕",
     keywords: ["호치민 야식 맛집", "호치민 1군 야식", "호치민 해장 맛집", "late night Korean food", "Korean hangover soup", "심야 짬뽕"],
     intro:
-      "여행 중 늦은 시간에 뜨거운 국물이나 매운 면이 생각날 때가 있습니다. 도야짬뽕은 10:30부터 새벽 03:30까지 운영해 저녁 식사와 늦은 식사에 맞는 메뉴를 제공합니다.",
+      `여행 중 늦은 시간에 뜨거운 국물이나 매운 면이 생각날 때가 있습니다. 도야짬뽕은 ${site.openingHoursText.ko} 운영해 저녁 식사와 늦은 식사에 맞는 메뉴를 제공합니다.`,
     sections: [
       {
         heading: "야식 검색에 잘 맞는 메뉴",
@@ -4882,7 +4882,7 @@ export const blogPosts: BlogPost[] = [
     slug: "quan-an-khuya-han-quoc-sai-gon",
     title: "Quán ăn khuya Hàn Quốc ở Sài Gòn: mì cay, jjambbong và món nóng Quận 1",
     description:
-      "DOYA JJAMBBONG mở cửa đến 03:30, phù hợp cho khách tìm quán ăn khuya Hàn Quốc, mì cay hải sản và món Hàn-Trung tại Quận 1.",
+      `DOYA JJAMBBONG mở cửa ${site.openingHoursText.vi}, phù hợp cho khách tìm quán ăn khuya Hàn Quốc, mì cay hải sản và món Hàn-Trung tại Quận 1.`,
     eyebrow: "Ăn khuya Quận 1",
     date: sharedDate,
     readTime: "3 min",
@@ -4895,7 +4895,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Mở cửa cho bữa tối muộn",
         body:
-          "DOYA phục vụ từ 10:30 đến 03:30, phù hợp cho bữa trưa, bữa tối và bữa ăn muộn tại trung tâm Sài Gòn."
+          `DOYA mở cửa ${site.openingHoursText.vi}, phù hợp cho bữa trưa, bữa tối và bữa ăn muộn tại trung tâm Sài Gòn.`
       },
       {
         heading: "Mì cay và món chia sẻ",
@@ -5124,7 +5124,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Open for late meals",
         body:
-          "DOYA is open daily from 10:30 AM to 3:30 AM, making it useful for lunch, dinner, and late meals in District 1."
+          `DOYA is open ${site.openingHoursText.en}, making it useful for lunch, dinner, and late meals in District 1.`
       },
       {
         heading: "Hangover-friendly menu choices",
@@ -5290,7 +5290,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The search intent is simple",
         body:
-          "People searching where to eat after drinking usually want something open, hot, filling, and easy to reach. DOYA is open daily from 10:30 AM to 3:30 AM in District 1."
+          `People searching where to eat after drinking usually want something open, hot, filling, and easy to reach. DOYA is open ${site.openingHoursText.en} in District 1.`
       },
       {
         heading: "Korean hangover soup keywords",
@@ -5919,7 +5919,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ben-thanh-bui-vien-han-guo-ye-xiao",
     title: "滨城市场和裴援街附近韩国夜宵 | 胡志明第1郡 DOYA",
     description:
-      "在 Ben Thanh、Bui Vien、胡志明第1郡附近寻找韩国夜宵、辣海鲜面、韩式中餐或饮酒后热汤? DOYA JJAMBBONG 营业到凌晨 03:30.",
+      `在 Ben Thanh、Bui Vien、胡志明第1郡附近寻找韩国夜宵、辣海鲜面、韩式中餐或饮酒后热汤? DOYA JJAMBBONG ${site.openingHoursText.zh}.`,
     eyebrow: "第1郡韩国夜宵",
     date: seoExpansionDate,
     readTime: "4 min",
@@ -5935,7 +5935,7 @@ export const blogPosts: BlogPost[] = [
       "胡志明辣海鲜面夜宵"
     ],
     intro:
-      "旅行中晚上想吃热汤、辣面或韩国中餐时, 位置和营业时间很重要. DOYA JJAMBBONG 位于第1郡中心区域, 每天营业到凌晨 03:30, 适合晚餐、夜宵和饮酒后热汤.",
+      `旅行中晚上想吃热汤、辣面或韩国中餐时, 位置和营业时间很重要. DOYA JJAMBBONG 位于第1郡中心区域, ${site.openingHoursText.zh}, 适合晚餐、夜宵和饮酒后热汤.`,
     sections: [
       {
         heading: "靠近游客常去区域",
@@ -6082,7 +6082,7 @@ export const blogPosts: BlogPost[] = [
     slug: "ben-thanh-bui-vien-korean-late-night-food",
     title: "ベンタイン市場・ブイビエン近くの深夜韓国料理 | DOYA JJAMBBONG",
     description:
-      "ベンタイン市場、ブイビエン、ホーチミン1区で深夜の韓国料理、チャンポン、飲んだ後の辛い海鮮麺を探す方へ。DOYA は深夜 03:30 まで営業.",
+      `ベンタイン市場、ブイビエン、ホーチミン1区で深夜の韓国料理、チャンポン、飲んだ後の辛い海鮮麺を探す方へ。DOYA は${site.openingHoursText.ja}営業.`,
     eyebrow: "深夜の韓国料理",
     date: seoExpansionDate,
     readTime: "4 min",
@@ -6113,7 +6113,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "遅い時間は事前確認がおすすめ",
         body:
-          "営業時間は 10:30 - 03:30 ですが、遅い時間の来店や持ち帰りは Zalo、KakaoTalk、電話で先に確認すると安心です。"
+          `営業時間は ${site.openingHoursText.ja} ですが、遅い時間の来店や持ち帰りは Zalo、KakaoTalk、電話で先に確認すると安心です。`
       }
     ],
     cta: "場所ページから Google Maps を開き、来店前に電話や Zalo で確認できます。"

@@ -17,7 +17,7 @@ export function Footer({ locale }: { locale: Locale }) {
         <div>
           <p className="text-sm font-black uppercase text-brass">{copy.visit}</p>
           <p className="mt-3 text-sm text-cream/75">{site.address}</p>
-          <p className="mt-1 text-sm text-cream/75">{site.openingHoursText}</p>
+          <p className="mt-1 text-sm text-cream/75">{site.openingHoursText[locale]}</p>
           <p className="mt-1 text-sm text-cream/75">{site.phone}</p>
           <p className="mt-1 text-sm text-cream/75">{site.email}</p>
           <div className="mt-4 flex flex-wrap gap-3">

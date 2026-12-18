@@ -559,11 +559,13 @@ export function restaurantJsonLd(locale: Locale) {
     },
     openingHours: site.openingHours,
     openingHoursSpecification: [
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Monday", opens: "00:00", closes: "21:30" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Tuesday", opens: "10:30", closes: "00:00" },
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        opens: "10:30",
-        closes: "03:30"
+        dayOfWeek: ["Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "00:00",
+        closes: "23:59"
       }
     ],
     cuisine: "Korean-Chinese, Korean, Noodles, Seafood",
