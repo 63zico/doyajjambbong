@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { visitTips } from "@/data/visitTips";
 import { Locale, site } from "@/lib/site";
 
 const guides = {
@@ -63,6 +65,27 @@ const guides = {
   ]
 } as const;
 
+const ids = ["top-five", "noodles", "groups", "guest-review", "parking", "directions", "allergies", "questions"];
+const dishes = ["seafood-jjambbong", "jajangmyeon", "tangsuyuk", "shrimp-fried-rice", "fried-mandu"];
+const phrases = [
+  "",
+  "Cho mình xin để riêng sốt chua ngọt được không ạ?",
+  "Cho mình xin thêm bát nhỏ để chia mì được không ạ?",
+  "",
+  "Cho mình hỏi chỗ gửi xe máy ở đâu, phí bao nhiêu và mấy giờ phải lấy xe ạ?",
+  "Cho mình đến DOYA JJAMBBONG, 77I đường Bùi Thị Xuân, Quận 1, TP. Hồ Chí Minh nhé.",
+  "Mình bị dị ứng tôm. Nước dùng hoặc sốt có tôm không ạ? Quán có dùng chung dầu chiên với tôm không ạ?",
+  "Tối nay lúc 7 giờ, quán còn bàn cho 4 người không ạ?"
+];
+const phraseLabel = {ko:"직원이나 기사에게 보여주세요", en:"Show this in Vietnamese", vi:"Câu hỏi gợi ý", ja:"ベトナム語で伝える", zh:"可出示以下越南语"};
+const translations = [
+  "", "탕수육 소스를 따로 받을 수 있을까요?", "면을 나눠 먹을 작은 그릇을 더 받을 수 있을까요?", "",
+  "오토바이는 어디에 세우고, 요금은 얼마이며, 몇 시까지 찾아야 하나요?",
+  "호치민 1군 부이티쑤언 거리 77I 도야짬뽕으로 가 주세요.",
+  "새우 알레르기가 있습니다. 육수나 소스에 새우가 들어가나요? 새우를 튀기는 기름을 같이 쓰나요?",
+  "오늘 저녁 7시에 네 명이 앉을 자리가 있나요?"
+];
+
 export function VisitGuide({ locale, reviewOnly = false }: { locale: Locale; reviewOnly?: boolean }) {
   const [title, top, how, groups, review, parking, hotel, allergy, faq, menu, map, call, more] = guides[locale];
   const rows = reviewOnly ? [review] : [top, how, groups, review, parking, hotel, allergy, faq];
@@ -70,15 +93,35 @@ export function VisitGuide({ locale, reviewOnly = false }: { locale: Locale; rev
     <section className="bg-cream" id="visit-guide">
       <div className="mx-auto max-w-7xl px-4 py-12">
         {reviewOnly ? <h2 className="mb-6 text-2xl font-black text-ink">{review[0]}</h2> : <h1 className="mb-6 text-3xl font-black text-ink">{title}</h1>}
-        <div className="grid items-start gap-3 md:grid-cols-2">
-          {rows.map(([heading, body]) => (
-            <details key={heading} open={reviewOnly || heading === top[0]} className="rounded-lg border border-ink/10 bg-white p-5">
-              <summary className="cursor-pointer font-bold text-ink">{reviewOnly ? "Tripadvisor · Departure35667032731" : heading}</summary>
-              <p className="mt-3 whitespace-pre-line leading-7 text-ink/80">{body}</p>
+        {!reviewOnly && <>
+          <p className="font-bold text-chili">{site.openingHoursText[locale]}</p>
+          <p className="mt-2">{site.address}</p>
+          <nav className="my-6 flex flex-wrap gap-2">
+            {rows.map(([heading], i) => <a key={heading} href={`#${ids[i]}`} className="rounded-lg border border-ink/20 bg-white px-3 py-2 text-sm font-bold hover:text-chili">{heading}</a>)}
+          </nav>
+        </>}
+        <div className="space-y-5">
+          {rows.map(([heading, body], i) => (
+            <article key={heading} id={reviewOnly ? undefined : ids[i]} className="scroll-mt-40 rounded-xl border border-ink/10 bg-white p-5 md:p-8">
+              {!reviewOnly && <h2 className="mb-4 text-xl font-black text-ink"><span className="mr-3 text-chili">0{i+1}</span>{heading}</h2>}
+              {!reviewOnly && i === 0 ?
+                <div className="grid grid-cols-2 gap-4 md:grid-cols-5">
+                  {body.split("\n").map((dish, n) => <figure key={dish}>
+                    <Image src={`/images/menu/doya-${dishes[n]}.jpg`} width={400} height={300} className="aspect-[4/3] w-full rounded-lg object-cover" alt={dish.slice(2)} />
+                    <figcaption className="mt-2 text-sm font-bold">{dish}</figcaption>
+                  </figure>)}
+                </div> :
+                <p className="max-w-3xl whitespace-pre-line leading-8 text-ink">{body}</p>}
+              {!reviewOnly && <p className="mt-4 max-w-3xl whitespace-pre-line leading-8 text-ink/80">{visitTips[locale][i]}</p>}
               {heading === review[0] && <a className="mt-3 inline-block text-chili underline" href={site.links.tripAdvisor}>Tripadvisor · Departure35667032731</a>}
-              {heading === parking[0] && <p className="mt-3">Cho mình hỏi chỗ gửi xe máy ở đâu và phí bao nhiêu ạ?</p>}
-              {heading === hotel[0] && <p className="mt-3">{site.address}</p>}
-            </details>
+              {!reviewOnly && phrases[i] && <div className="mt-4 max-w-3xl rounded-lg bg-cream p-4">
+                <p className="text-sm font-bold text-chili">{phraseLabel[locale]}</p>
+                {locale === "ko" && <p className="mt-2">{translations[i]}</p>}
+                <p lang="vi" className="mt-2 font-medium">{phrases[i]}</p>
+              </div>}
+              {!reviewOnly && i === 5 && <a className="mt-4 block font-bold text-chili underline" href={site.links.googleMaps}>{map} · {site.address}</a>}
+              {!reviewOnly && (i === 4 || i === 7) && <a className="mt-4 block font-bold text-chili underline" href={site.links.delivery}>Zalo · {site.phone}</a>}
+            </article>
           ))}
         </div>
         <div className="mt-5 flex flex-wrap gap-5 font-bold text-chili underline">
