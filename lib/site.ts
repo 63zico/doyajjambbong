@@ -56,6 +56,7 @@ export const paths = [
   "faq",
   "reviews",
   "branches",
+  "visit-guide",
   "return-policy"
 ] as const;
 

@@ -69,7 +69,7 @@ export function VisitGuide({ locale, reviewOnly = false }: { locale: Locale; rev
   return (
     <section className="bg-cream" id="visit-guide">
       <div className="mx-auto max-w-7xl px-4 py-12">
-        <h2 className="mb-6 text-2xl font-black text-ink">{reviewOnly ? review[0] : title}</h2>
+        {reviewOnly ? <h2 className="mb-6 text-2xl font-black text-ink">{review[0]}</h2> : <h1 className="mb-6 text-3xl font-black text-ink">{title}</h1>}
         <div className="grid items-start gap-3 md:grid-cols-2">
           {rows.map(([heading, body]) => (
             <details key={heading} open={reviewOnly || heading === top[0]} className="rounded-lg border border-ink/10 bg-white p-5">

@@ -41,6 +41,7 @@ export const navLabels: Record<Locale, Record<PageSlug, string>> = {
     faq: "FAQ",
     reviews: "Đánh giá",
     branches: "Chi nhánh",
+    "visit-guide": "Hướng dẫn ghé quán",
     "return-policy": "Chính sách đổi trả"
   },
   ko: {
@@ -63,6 +64,7 @@ export const navLabels: Record<Locale, Record<PageSlug, string>> = {
     faq: "FAQ",
     reviews: "리뷰",
     branches: "호치민 지점",
+    "visit-guide": "방문 가이드",
     "return-policy": "환불/반품 정책"
   },
   en: {
@@ -85,6 +87,7 @@ export const navLabels: Record<Locale, Record<PageSlug, string>> = {
     faq: "FAQ",
     reviews: "Reviews",
     branches: "Branches",
+    "visit-guide": "Visit guide",
     "return-policy": "Return Policy"
   },
   zh: {
@@ -107,6 +110,7 @@ export const navLabels: Record<Locale, Record<PageSlug, string>> = {
     faq: "FAQ",
     reviews: "评价",
     branches: "分店",
+    "visit-guide": "到店指南",
     "return-policy": "退换政策"
   },
   ja: {
@@ -129,6 +133,7 @@ export const navLabels: Record<Locale, Record<PageSlug, string>> = {
     faq: "FAQ",
     reviews: "レビュー",
     branches: "店舗",
+    "visit-guide": "来店ガイド",
     "return-policy": "返品ポリシー"
   }
 };
@@ -1934,4 +1939,21 @@ const competitiveLandingPages: Record<Locale, Partial<Record<PageSlug, PageConte
 
 for (const locale of Object.keys(competitiveLandingPages) as Locale[]) {
   Object.assign(pageContent[locale], competitiveLandingPages[locale]);
+}
+
+const visitDescriptions = {
+  vi: "Gợi ý món cho 1, 2 hoặc 4 người, cách ăn mì, đường đi, gửi xe máy và lưu ý dị ứng tại DOYA Quận 1.",
+  ko: "호치민 1군 도야짬뽕의 인원별 추천 메뉴, 면 먹는 법, 호텔에서 오는 길, 오토바이 주차 문의와 알레르기 안내를 확인하세요.",
+  en: "Plan your visit to DOYA District 1 with menu ideas for one, two or four, noodle tips, directions, motorbike parking enquiries and allergy information.",
+  zh: "查看胡志明市第1郡 DOYA 的多人点餐建议、吃面方法、酒店出发路线、摩托车停车咨询和过敏提示。",
+  ja: "ホーチミン1区のDOYAの人数別の注文例、麺の食べ方、ホテルからの行き方、駐輪とアレルギーの確認方法をご紹介します。"
+};
+
+for (const locale of site.locales) {
+  const nav = navLabels[locale]["visit-guide"];
+  const description = visitDescriptions[locale];
+  pageContent[locale]["visit-guide"] = {
+    slug: "visit-guide", nav, title: nav + " | DOYA JJAMBBONG", description,
+    h1: nav, eyebrow: site.name, subtitle: description, summary: description, sections: []
+  };
 }

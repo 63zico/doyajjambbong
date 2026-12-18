@@ -64,10 +64,20 @@ export default async function ContentPage({ params }: { params: Promise<PagePara
       {slug === "mi-tuong-den-han-quoc-quan-1" ? <JsonLd data={miTuongDenImageJsonLd(locale)} /> : null}
       {slug === "branches" || slug === "" ? <JsonLd data={branchesJsonLd(locale)} /> : null}
       <Header locale={locale} slug={slug} />
-      {slug === "" ? <HomePage locale={locale} /> : <InnerPage locale={locale} slug={slug} />}
+      {slug === "" ? <HomePage locale={locale} /> : slug === "visit-guide" ? <main><VisitGuide locale={locale} /><MapBlock locale={locale} /></main> : <InnerPage locale={locale} slug={slug} />}
       <Footer locale={locale} />
       <StickyCta locale={locale} />
     </>
+  );
+}
+
+function GuideLink({ locale }: { locale: Locale }) {
+  return (
+    <div id="visit-guide" className="scroll-mt-36 bg-bone px-4 py-5 text-center">
+      <Link className="inline-flex rounded-lg bg-chili px-6 py-3 font-bold text-white" href={localizedPath(locale, "visit-guide")}>
+        {pageContent[locale]["visit-guide"].nav} →
+      </Link>
+    </div>
   );
 }
 
@@ -128,7 +138,7 @@ function HomePage({ locale }: { locale: Locale }) {
       </section>
       <RecommendedOrderSection locale={locale} />
       {locale === "vi" ? <MiTuongDenLinkBand locale={locale} /> : null}
-      <VisitGuide locale={locale} />
+      <GuideLink locale={locale} />
       <WhyDoya locale={locale} />
       <SpiceGuide locale={locale} />
       <TrustStrip locale={locale} />
@@ -357,6 +367,7 @@ function InnerPage({ locale, slug }: { locale: Locale; slug: PageSlug }) {
       </section>
       {locale === "vi" && miTuongDenLinkPages.includes(slug) ? <MiTuongDenLinkBand locale={locale} /> : null}
       {slug === "mi-tuong-den-han-quoc-quan-1" ? <MiTuongDenLanding locale={locale} /> : null}
+      {slug === "menu" ? <GuideLink locale={locale} /> : null}
       {slug === "menu" ? <MenuPreview locale={locale} full /> : null}
       {slug === "korean-food-delivery-ho-chi-minh" ? <OrderMethodButtons locale={locale} /> : null}
       {slug === "faq" ? <FaqSection locale={locale} /> : null}

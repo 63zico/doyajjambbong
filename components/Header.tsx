@@ -7,6 +7,7 @@ import { Locale, PageSlug, site, localizedPath } from "@/lib/site";
 const mainPaths: PageSlug[] = [
   "",
   "menu",
+  "visit-guide",
   "korean-food-delivery-ho-chi-minh",
   "late-night-korean-food-ho-chi-minh",
   "location-contact",
