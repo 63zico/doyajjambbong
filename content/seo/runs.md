@@ -113,3 +113,8 @@
 
 - 12월 18일에 실제 본문이 변경된 글 16개의 원 발행일을 유지하고 수정일과 사이트맵을 교정했다. 5개 언어 FAQ와 구조화 데이터에 현지 영업시간을 추가했다. 배포 https://8868ef41.doya-jjambbong-website.pages.dev 후 공개 글 16개와 FAQ 5개 검증 완료.
 - 외부 검색 결과 /ko/branches 및 /en 에서 전날 수집된 03:30 표기가 남아 있었다. 공개 사이트에서는 종전 시간 미검출. 매일 운영 절차에 검색 문구 대조 추가. 이 기록 시점에 서치콘솔 제출 미확인.
+
+### 2026-12-19 — Search Console 수동 제출 확인
+
+- 로그인된 도메인 속성에서 https://doyajjambbong.com/sitemap.xml 재제출 성공. /, /vi, /ko, /en, /ko/branches, /ko/korean-chinese-food-ho-chi-minh, /ko/faq 총 7개 URL의 우선 수집 대기열 등록을 각각 확인했다. 동일 URL 재요청은 생략한다.
+- /ko의 9월 2일 수집 기록에는 X-Robots-Tag noindex가 있었으나 현재 7개 URL 직접 요청은 모두 HTTP 200이고 응답 헤더와 본문에서 noindex가 검출되지 않았다. /vi는 검사 시 이미 색인 상태였다. 새 색인 및 검색 문구 갱신은 미확인이다. 이번 브라우저 로그인은 상시 API 연결을 의미하지 않는다.
