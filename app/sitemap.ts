@@ -48,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return {
       url: `${site.baseUrl}${blogPath(post.locale, post.slug)}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.modifiedDate ?? post.date),
       changeFrequency: "monthly" as const,
       priority: 0.75,
       ...(alternatePosts.length

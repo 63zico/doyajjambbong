@@ -55,6 +55,7 @@ export async function generateMetadata({ params }: { params: Promise<PageParams>
       siteName: site.name,
       type: "article",
       publishedTime: post.date,
+      modifiedTime: post.modifiedDate ?? post.date,
       images: [
         {
           url: `${site.baseUrl}${post.image}`,
@@ -92,7 +93,7 @@ export default async function BlogPostPage({ params }: { params: Promise<PagePar
     description: post.description,
     image: articleImages,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.modifiedDate ?? post.date,
     inLanguage: locale,
     articleSection: post.eyebrow,
     isPartOf: {

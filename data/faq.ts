@@ -1,4 +1,4 @@
-import { Locale } from "@/lib/site";
+import { Locale, site } from "@/lib/site";
 
 export type FaqItem = {
   question: string;
@@ -7,6 +7,10 @@ export type FaqItem = {
 
 export const faqs: Record<Locale, FaqItem[]> = {
   en: [
+    {
+      question: "Is DOYA JJAMBBONG in District 1 open 24 hours every day?",
+      answer: `We open around the clock Wednesday through Sunday. We close at 9:30 pm on Monday and reopen at 10:30 am on Tuesday, Ho Chi Minh City time. ${site.openingHoursText.en}`
+    },
     {
       question: "What is jjambbong?",
       answer:
@@ -70,6 +74,10 @@ export const faqs: Record<Locale, FaqItem[]> = {
   ],
   vi: [
     {
+      question: "DOYA JJAMBBONG Quận 1 có mở cửa 24/24 mỗi ngày không?",
+      answer: `Quán mở 24/24 từ thứ Tư đến Chủ Nhật, đóng lúc 21:30 thứ Hai và mở lại lúc 10:30 sáng thứ Ba theo giờ TP. Hồ Chí Minh. ${site.openingHoursText.vi}`
+    },
+    {
       question: "Jjambbong la gi? Co phai mi cay Han Quoc khong?",
       answer:
         "Jjambbong la mon mi cay Han Quoc kieu Han-Trung voi nuoc dung do, hai san, rau va mui vi ap chao dam da. Mot so khach cung tim bang tu mi cay, champong hoac champon."
@@ -116,6 +124,10 @@ export const faqs: Record<Locale, FaqItem[]> = {
     }
   ],
   ko: [
+    {
+      question: "호치민 1군 도야짬뽕은 매일 24시간 영업하나요?",
+      answer: `수요일부터 일요일까지 24시간 영업합니다. 월요일 밤 9시 30분에 문을 닫고 화요일 오전 10시 30분에 다시 엽니다. 호치민 현지 시간 기준입니다. ${site.openingHoursText.ko}`
+    },
     {
       question: "짬뽕은 어떤 음식인가요?",
       answer:
@@ -164,6 +176,10 @@ export const faqs: Record<Locale, FaqItem[]> = {
   ],
   zh: [
     {
+      question: "胡志明市第1郡 DOYA 每天都24小时营业吗？",
+      answer: `周三至周日全天营业。周一晚上9点半打烊，周二上午10点半重新营业，均为胡志明市当地时间。 ${site.openingHoursText.zh}`
+    },
+    {
       question: "Jjambbong 是什么?",
       answer: "Jjambbong 是韩式中餐的辣海鲜汤面, 有红色辣汤、海鲜、蔬菜和锅气. 有些客人也会搜索 champong, champon 或 jjamppong."
     },
@@ -205,6 +221,10 @@ export const faqs: Record<Locale, FaqItem[]> = {
     }
   ],
   ja: [
+    {
+      question: "ホーチミン1区のDOYAは毎日24時間営業ですか？",
+      answer: `水曜から日曜までは24時間営業です。月曜の午後9時30分に閉店し、火曜の午前10時30分に営業を再開します。時刻はホーチミン現地時間です。 ${site.openingHoursText.ja}`
+    },
     {
       question: "Jjambbong とは何ですか?",
       answer:
