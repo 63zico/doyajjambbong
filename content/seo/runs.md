@@ -103,3 +103,8 @@
 - Clean working tree and no duplicate run. Friday maintenance check after yesterday's one-topic, five-language publication; no new content or deployment warranted by this check.
 - Content validation passed for 127 posts. All five live rice-comparison pages passed self-canonical, reciprocal language alternates, Vietnamese x-default, localized blog-index and sitemap inclusion checks. Both menu/contact destinations in each language returned successfully; article JPEG verified. Sitemap remains at 268 unique URLs.
 - No new topic, translation, content edit or publication-date change. Search Console remains unconnected; these availability checks do not establish Google indexing or ranking.
+
+## 2026-12-19 — 방문 가이드 공개 상태 점검
+
+- 당일 중복 기록과 작업 트리 변경 없음. 게시물 127개 검사 통과. 5개 언어 방문 가이드의 8개 항목, 월요일 마감 표기, 자기 canonical, 상호 hreflang, 베트남어 x-default, 사이트맵 수록을 확인했다. 메뉴 사진 5개와 언어별 블로그 목록의 밥 메뉴 비교 글 링크도 정상이다.
+- 기존 배포 https://44a8c3a6.doya-jjambbong-website.pages.dev 유지. 직전 가이드 배포 https://b8dbd280.doya-jjambbong-website.pages.dev . 신규 발행 및 재배포 없음. Search Console 미연결로 색인과 순위는 확인하지 않았다.
