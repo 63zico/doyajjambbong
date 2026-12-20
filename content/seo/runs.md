@@ -118,3 +118,8 @@
 
 - 로그인된 도메인 속성에서 https://doyajjambbong.com/sitemap.xml 재제출 성공. /, /vi, /ko, /en, /ko/branches, /ko/korean-chinese-food-ho-chi-minh, /ko/faq 총 7개 URL의 우선 수집 대기열 등록을 각각 확인했다. 동일 URL 재요청은 생략한다.
 - /ko의 9월 2일 수집 기록에는 X-Robots-Tag noindex가 있었으나 현재 7개 URL 직접 요청은 모두 HTTP 200이고 응답 헤더와 본문에서 noindex가 검출되지 않았다. /vi는 검사 시 이미 색인 상태였다. 새 색인 및 검색 문구 갱신은 미확인이다. 이번 브라우저 로그인은 상시 API 연결을 의미하지 않는다.
+
+## 2026-12-20 — 영업시간 검색 결과 대조
+
+- 127개 글 검사 통과. 외부 검색에서 /en/visit-guide(당일 수집)는 현재 시간표가 보이지만 /ko(3일 전 수집), /ko/korean-chinese-food-ho-chi-minh(2일 전 수집)는 03:30 표기가 남아 있다. 검색 결과 전체 갱신 및 구글 재색인 완료 여부는 미확인.
+- 공개 한국어·영어 7개 페이지에서 현재 시간표, 자기 canonical, 사이트맵 수록 확인. 한국어 홈 언어 링크와 x-default, 양 언어 FAQ 구조화 데이터, 한국어 블로그 목록 및 볶음밥 JPEG 확인. 일시적 연결 지연 후 재시도 성공. 중복 색인 요청, 신규 글, 재배포 없음.
