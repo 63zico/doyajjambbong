@@ -223,5 +223,120 @@
     ],
     "audienceReason": "Choosing between rice dishes is useful to all five language audiences. All versions preserve the same composition and ordering questions.",
     "translationReviewed": true
+  },
+  {
+    "key": "vi/boiled-vs-fried-mandu",
+    "intent": "mandu-texture-piece-count",
+    "novelty": "Existing jajangmyeon pairings mention mandu but do not explain the 4/8/20 PC labels or divide orders among two or four diners. Menu cards list individual options.",
+    "status": "verified",
+    "verifiedAt": "2026-12-23",
+    "sources": [
+      "data/menu.ts: Boiled Mandu and Fried Mandu",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Piece counts only. Equal splits are arithmetic examples, not serving recommendations. No filling, price or availability claims.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ko/boiled-vs-fried-mandu",
+    "intent": "mandu-texture-piece-count",
+    "novelty": "Existing jajangmyeon pairings mention mandu but do not explain the 4/8/20 PC labels or divide orders among two or four diners. Menu cards list individual options.",
+    "status": "verified",
+    "verifiedAt": "2026-12-23",
+    "sources": [
+      "data/menu.ts: Boiled Mandu and Fried Mandu",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/ko/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Piece counts only. Equal splits are arithmetic examples, not serving recommendations. No filling, price or availability claims.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
+    "translationReviewed": true
+  },
+  {
+    "key": "en/boiled-vs-fried-mandu",
+    "intent": "mandu-texture-piece-count",
+    "novelty": "Existing jajangmyeon pairings mention mandu but do not explain the 4/8/20 PC labels or divide orders among two or four diners. Menu cards list individual options.",
+    "status": "verified",
+    "verifiedAt": "2026-12-23",
+    "sources": [
+      "data/menu.ts: Boiled Mandu and Fried Mandu",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Piece counts only. Equal splits are arithmetic examples, not serving recommendations. No filling, price or availability claims.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
+    "translationReviewed": true
+  },
+  {
+    "key": "zh/boiled-vs-fried-mandu",
+    "intent": "mandu-texture-piece-count",
+    "novelty": "Existing jajangmyeon pairings mention mandu but do not explain the 4/8/20 PC labels or divide orders among two or four diners. Menu cards list individual options.",
+    "status": "verified",
+    "verifiedAt": "2026-12-23",
+    "sources": [
+      "data/menu.ts: Boiled Mandu and Fried Mandu",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/zh/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Piece counts only. Equal splits are arithmetic examples, not serving recommendations. No filling, price or availability claims.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ja/boiled-vs-fried-mandu",
+    "intent": "mandu-texture-piece-count",
+    "novelty": "Existing jajangmyeon pairings mention mandu but do not explain the 4/8/20 PC labels or divide orders among two or four diners. Menu cards list individual options.",
+    "status": "verified",
+    "verifiedAt": "2026-12-23",
+    "sources": [
+      "data/menu.ts: Boiled Mandu and Fried Mandu",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/ja/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Piece counts only. Equal splits are arithmetic examples, not serving recommendations. No filling, price or availability claims.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
+    "translationReviewed": true
   }
 ]
