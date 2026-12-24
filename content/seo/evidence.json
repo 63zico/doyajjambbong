@@ -338,5 +338,120 @@
     ],
     "audienceReason": "All five audiences use the same PC labels and may share dumplings with noodles.",
     "translationReviewed": true
+  },
+  {
+    "key": "vi/chili-shrimp-vs-cream-shrimp",
+    "intent": "compare-shrimp-sauces",
+    "novelty": "The tourist guide mentions chili shrimp and the rice guide compares mains. No dedicated comparison of these shrimp sauces and shared garnishes in the 132 posts or landing pages.",
+    "status": "verified",
+    "verifiedAt": "2026-12-24",
+    "sources": [
+      "data/menu.ts: Chili Shrimp and Cream Shrimp",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions only. Pairings are suggestions. No ingredient completeness, dietary safety, price or stock guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ko/chili-shrimp-vs-cream-shrimp",
+    "intent": "compare-shrimp-sauces",
+    "novelty": "The tourist guide mentions chili shrimp and the rice guide compares mains. No dedicated comparison of these shrimp sauces and shared garnishes in the 132 posts or landing pages.",
+    "status": "verified",
+    "verifiedAt": "2026-12-24",
+    "sources": [
+      "data/menu.ts: Chili Shrimp and Cream Shrimp",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions only. Pairings are suggestions. No ingredient completeness, dietary safety, price or stock guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
+    "translationReviewed": true
+  },
+  {
+    "key": "en/chili-shrimp-vs-cream-shrimp",
+    "intent": "compare-shrimp-sauces",
+    "novelty": "The tourist guide mentions chili shrimp and the rice guide compares mains. No dedicated comparison of these shrimp sauces and shared garnishes in the 132 posts or landing pages.",
+    "status": "verified",
+    "verifiedAt": "2026-12-24",
+    "sources": [
+      "data/menu.ts: Chili Shrimp and Cream Shrimp",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions only. Pairings are suggestions. No ingredient completeness, dietary safety, price or stock guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
+    "translationReviewed": true
+  },
+  {
+    "key": "zh/chili-shrimp-vs-cream-shrimp",
+    "intent": "compare-shrimp-sauces",
+    "novelty": "The tourist guide mentions chili shrimp and the rice guide compares mains. No dedicated comparison of these shrimp sauces and shared garnishes in the 132 posts or landing pages.",
+    "status": "verified",
+    "verifiedAt": "2026-12-24",
+    "sources": [
+      "data/menu.ts: Chili Shrimp and Cream Shrimp",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions only. Pairings are suggestions. No ingredient completeness, dietary safety, price or stock guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ja/chili-shrimp-vs-cream-shrimp",
+    "intent": "compare-shrimp-sauces",
+    "novelty": "The tourist guide mentions chili shrimp and the rice guide compares mains. No dedicated comparison of these shrimp sauces and shared garnishes in the 132 posts or landing pages.",
+    "status": "verified",
+    "verifiedAt": "2026-12-24",
+    "sources": [
+      "data/menu.ts: Chili Shrimp and Cream Shrimp",
+      "data/menu-localization.ts",
+      "https://doyajjambbong.com/en/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Menu descriptions only. Pairings are suggestions. No ingredient completeness, dietary safety, price or stock guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
+    "translationReviewed": true
   }
 ]

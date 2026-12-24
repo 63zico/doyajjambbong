@@ -140,3 +140,9 @@
 - Wrangler 로그인 복구 확인. 5개 공개 메뉴에서 물만두 20개와 군만두 4개·8개를 재확인하고 월요일 보류 원고를 오늘 날짜로 발행했다. 오늘 1주제, 최근 7일 2주제. 기존 짜장면 조합 글과 달리 개수 표기와 나눠 먹는 계산을 안내한다.
 - 테스트·린트·빌드 통과. https://4d31ce7f.doya-jjambbong-website.pages.dev 배포 후 5개 언어 boiled-vs-fried-mandu 글, 블로그, 사이트맵, 자기 canonical, 상호 언어 링크, 베트남어 x-default, 메뉴·위치 링크 및 JPEG 확인. 직전 배포 https://8868ef41.doya-jjambbong-website.pages.dev .
 - /zh/signature-jjambbong 검색 문구(5일 전 수집)는 03:30 잔존, /en/visit-guide(3일 전 수집)는 새 시간표. 실제 두 페이지와 한국어 홈 및 한·영 FAQ에는 새 시간표가 표시된다. 검색 색인 갱신 완료 여부는 미확인.
+
+## 2026-12-24 — 칠리새우와 크림새우 비교
+
+- 기존 132개 글 중 새우볶음밥 비교 및 여행객 메뉴 소개와 구별되는 소스 선택과 공통 고명 안내를 5개 언어로 발행했다. 오늘 1주제, 12월 18~24일 2주제. 공개 메뉴 5종과 data/menu.ts, 현지화 자료를 확인했고 참깨와 아몬드는 영어와 베트남어 메뉴에서 교차 확인했다.
+- 검사·테스트·린트·빌드 통과. https://98213de1.doya-jjambbong-website.pages.dev 배포 후 공개 글 5개, 블로그 목록, 사이트맵, 자기 canonical, 상호 hreflang, 베트남어 x-default, 메뉴·위치 링크와 사진 확인. 직전 배포 https://4d31ce7f.doya-jjambbong-website.pages.dev .
+- 검색 문구 /zh/signature-jjambbong(6일 전 수집)는 03:30 잔존, /en/visit-guide(전날 수집)는 현재 시간표. 실제 두 페이지와 한·영 FAQ는 현재 시간표. 신규 글의 구글 색인과 순위는 미확인.
