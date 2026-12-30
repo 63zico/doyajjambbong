@@ -453,5 +453,120 @@
     ],
     "audienceReason": "All five audiences choose shared dishes alongside noodles and benefit from the garnish notes in the English and Vietnamese menus.",
     "translationReviewed": true
+  },
+  {
+    "key": "vi/gan-jajang-sauce-on-the-side",
+    "intent": "order-and-mix-gan-jajang",
+    "novelty": "137-post inventory and jajang landing pages cover classic noodles and pairings. This guide distinguishes the Vietnamese order names and shows how to portion the separate gan jajang sauce.",
+    "status": "verified",
+    "verifiedAt": "2026-12-30",
+    "sources": [
+      "data/menu.ts: Jajangmyeon and Gan Jajang",
+      "data/menu-localization.ts: Gan Jajang",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Mixing advice is optional. No takeaway packaging, pricing or availability promises.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ko/gan-jajang-sauce-on-the-side",
+    "intent": "order-and-mix-gan-jajang",
+    "novelty": "137-post inventory and jajang landing pages cover classic noodles and pairings. This guide distinguishes the Vietnamese order names and shows how to portion the separate gan jajang sauce.",
+    "status": "verified",
+    "verifiedAt": "2026-12-30",
+    "sources": [
+      "data/menu.ts: Jajangmyeon and Gan Jajang",
+      "data/menu-localization.ts: Gan Jajang",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Mixing advice is optional. No takeaway packaging, pricing or availability promises.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "en/gan-jajang-sauce-on-the-side",
+    "intent": "order-and-mix-gan-jajang",
+    "novelty": "137-post inventory and jajang landing pages cover classic noodles and pairings. This guide distinguishes the Vietnamese order names and shows how to portion the separate gan jajang sauce.",
+    "status": "verified",
+    "verifiedAt": "2026-12-30",
+    "sources": [
+      "data/menu.ts: Jajangmyeon and Gan Jajang",
+      "data/menu-localization.ts: Gan Jajang",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/en/menu"
+    ],
+    "limitations": "Mixing advice is optional. No takeaway packaging, pricing or availability promises.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "zh/gan-jajang-sauce-on-the-side",
+    "intent": "order-and-mix-gan-jajang",
+    "novelty": "137-post inventory and jajang landing pages cover classic noodles and pairings. This guide distinguishes the Vietnamese order names and shows how to portion the separate gan jajang sauce.",
+    "status": "verified",
+    "verifiedAt": "2026-12-30",
+    "sources": [
+      "data/menu.ts: Jajangmyeon and Gan Jajang",
+      "data/menu-localization.ts: Gan Jajang",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/zh/menu"
+    ],
+    "limitations": "Mixing advice is optional. No takeaway packaging, pricing or availability promises.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ja/gan-jajang-sauce-on-the-side",
+    "intent": "order-and-mix-gan-jajang",
+    "novelty": "137-post inventory and jajang landing pages cover classic noodles and pairings. This guide distinguishes the Vietnamese order names and shows how to portion the separate gan jajang sauce.",
+    "status": "verified",
+    "verifiedAt": "2026-12-30",
+    "sources": [
+      "data/menu.ts: Jajangmyeon and Gan Jajang",
+      "data/menu-localization.ts: Gan Jajang",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/ja/menu"
+    ],
+    "limitations": "Mixing advice is optional. No takeaway packaging, pricing or availability promises.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
+    "translationReviewed": true
   }
 ]
