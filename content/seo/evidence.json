@@ -568,5 +568,119 @@
     ],
     "audienceReason": "Diners in all five languages can use the Vietnamese order phrase and separate sauce instructions.",
     "translationReviewed": true
+  },
+  {
+    "key": "vi/sujebi-vs-soft-tofu-jjambbong",
+    "intent": "choose-sujebi-or-soft-tofu-by-texture",
+    "novelty": "142 existing posts and signature guides cover general spice choices but not hand-torn dough versus soft tofu texture with Vietnamese order phrases.",
+    "status": "verified",
+    "verifiedAt": "2026-12-31",
+    "sources": [
+      "data/menu.ts:274-298",
+      "data/menu-localization.ts:40-47,286-293",
+      "https://doyajjambbong.com/vi/menu"
+    ],
+    "limitations": "Both marked spicy. No comparison of heat levels, ingredients excluded, availability or price guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "The texture comparison and Vietnamese ordering phrases help diners across all five menu languages.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ko/sujebi-vs-soft-tofu-jjambbong",
+    "intent": "choose-sujebi-or-soft-tofu-by-texture",
+    "novelty": "142 existing posts and signature guides cover general spice choices but not hand-torn dough versus soft tofu texture with Vietnamese order phrases.",
+    "status": "verified",
+    "verifiedAt": "2026-12-31",
+    "sources": [
+      "data/menu.ts:274-298",
+      "data/menu-localization.ts:40-47,286-293",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/ko/menu"
+    ],
+    "limitations": "Both marked spicy. No comparison of heat levels, ingredients excluded, availability or price guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "The texture comparison and Vietnamese ordering phrases help diners across all five menu languages.",
+    "translationReviewed": true
+  },
+  {
+    "key": "en/sujebi-vs-soft-tofu-jjambbong",
+    "intent": "choose-sujebi-or-soft-tofu-by-texture",
+    "novelty": "142 existing posts and signature guides cover general spice choices but not hand-torn dough versus soft tofu texture with Vietnamese order phrases.",
+    "status": "verified",
+    "verifiedAt": "2026-12-31",
+    "sources": [
+      "data/menu.ts:274-298",
+      "data/menu-localization.ts:40-47,286-293",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/en/menu"
+    ],
+    "limitations": "Both marked spicy. No comparison of heat levels, ingredients excluded, availability or price guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "The texture comparison and Vietnamese ordering phrases help diners across all five menu languages.",
+    "translationReviewed": true
+  },
+  {
+    "key": "zh/sujebi-vs-soft-tofu-jjambbong",
+    "intent": "choose-sujebi-or-soft-tofu-by-texture",
+    "novelty": "142 existing posts and signature guides cover general spice choices but not hand-torn dough versus soft tofu texture with Vietnamese order phrases.",
+    "status": "verified",
+    "verifiedAt": "2026-12-31",
+    "sources": [
+      "data/menu.ts:274-298",
+      "data/menu-localization.ts:40-47,286-293",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/zh/menu"
+    ],
+    "limitations": "Both marked spicy. No comparison of heat levels, ingredients excluded, availability or price guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "The texture comparison and Vietnamese ordering phrases help diners across all five menu languages.",
+    "translationReviewed": true
+  },
+  {
+    "key": "ja/sujebi-vs-soft-tofu-jjambbong",
+    "intent": "choose-sujebi-or-soft-tofu-by-texture",
+    "novelty": "142 existing posts and signature guides cover general spice choices but not hand-torn dough versus soft tofu texture with Vietnamese order phrases.",
+    "status": "verified",
+    "verifiedAt": "2026-12-31",
+    "sources": [
+      "data/menu.ts:274-298",
+      "data/menu-localization.ts:40-47,286-293",
+      "https://doyajjambbong.com/vi/menu",
+      "https://doyajjambbong.com/ja/menu"
+    ],
+    "limitations": "Both marked spicy. No comparison of heat levels, ingredients excluded, availability or price guarantees.",
+    "targetLocales": [
+      "vi",
+      "ko",
+      "en",
+      "zh",
+      "ja"
+    ],
+    "audienceReason": "The texture comparison and Vietnamese ordering phrases help diners across all five menu languages.",
+    "translationReviewed": true
   }
 ]

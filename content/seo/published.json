@@ -1233,5 +1233,220 @@
         "href": "/ja/location-contact"
       }
     ]
+  },
+  {
+    "locale": "vi",
+    "slug": "sujebi-vs-soft-tofu-jjambbong",
+    "alternateGroup": "choose-sujebi-or-soft-tofu-by-texture",
+    "date": "2026-12-31",
+    "title": "Mì jjambbong sujebi hay đậu hũ non? Chọn theo độ dai, mềm",
+    "description": "Hai tô mì cay ở DOYA Quận 1 khác nhau ở từng miếng bột dai và đậu hũ non mềm. Xem tên món để gọi đúng tô bạn thích.",
+    "eyebrow": "Chọn món",
+    "readTime": "1 phút",
+    "image": "/images/menu/doya-sujebi-jjambbong.jpg",
+    "imageAlt": "Tô jjambbong sujebi tại DOYA Quận 1",
+    "keywords": [
+      "jjambbong sujebi",
+      "mì jjambbong đậu hũ non",
+      "mì cay Quận 1"
+    ],
+    "intro": "Nếu muốn ăn cay nhưng phân vân giữa hai món, hãy nghĩ đến thứ bạn muốn xúc cùng một thìa nước dùng đỏ.",
+    "sections": [
+      {
+        "heading": "Thích nhai miếng bột dai",
+        "body": "Chọn Mì jjambbong sujebi. Sujebi là những miếng bột được xé bằng tay. Thử xúc một miếng cùng ít rau để cảm nhận độ dai của bột."
+      },
+      {
+        "heading": "Thích vị mềm của đậu hũ",
+        "body": "Mì jjambbong đậu hũ non có hải sản và rau. Dùng thìa đỡ miếng đậu để đậu không bị vỡ. Đậu mềm nhưng nước dùng vẫn cay."
+      },
+      {
+        "heading": "Gọi món bằng tiếng Việt",
+        "body": "Bạn có thể nói “Cho mình một tô mì jjambbong sujebi ạ” hoặc “Cho mình một tô mì jjambbong đậu hũ non ạ”."
+      }
+    ],
+    "cta": "Xem hai món trong thực đơn rồi gửi tên món khi đặt hàng.",
+    "relatedLinks": [
+      {
+        "label": "Xem thực đơn",
+        "href": "/vi/menu"
+      },
+      {
+        "label": "Đặt bàn hoặc giao hàng",
+        "href": "/vi/korean-food-delivery-ho-chi-minh"
+      }
+    ]
+  },
+  {
+    "locale": "ko",
+    "slug": "sujebi-vs-soft-tofu-jjambbong",
+    "alternateGroup": "choose-sujebi-or-soft-tofu-by-texture",
+    "date": "2026-12-31",
+    "title": "수제비짬뽕과 순두부짬뽕, 한 숟갈의 차이",
+    "description": "호치민 1군 도야짬뽕에서 쫄깃한 수제비와 부드러운 순두부 중 취향에 맞게 고르는 법과 베트남어 주문 문장을 소개합니다.",
+    "eyebrow": "짬뽕 고르기",
+    "readTime": "1분",
+    "image": "/images/menu/doya-sujebi-jjambbong.jpg",
+    "imageAlt": "도야짬뽕 1군점의 수제비짬뽕 한 그릇",
+    "keywords": [
+      "수제비짬뽕",
+      "순두부짬뽕",
+      "호치민 짬뽕 주문"
+    ],
+    "intro": "둘 다 얼큰한 빨간 국물이라면 숟가락에 무엇을 올려 먹고 싶은지 떠올려 보세요.",
+    "sections": [
+      {
+        "heading": "쫄깃하게 씹는 맛이 당길 때",
+        "body": "수제비짬뽕에는 손으로 뜯은 반죽이 들어갑니다. 국물에 잠긴 수제비 한 조각에 채소를 조금 얹어 씹어 보세요."
+      },
+      {
+        "heading": "부드럽게 넘어가는 한 입이 좋을 때",
+        "body": "순두부짬뽕에는 순두부와 해산물, 채소가 들어갑니다. 숟가락으로 아래부터 받쳐 뜨면 순두부가 덜 부서져요. 식감은 부드럽지만 국물은 매워요."
+      },
+      {
+        "heading": "베트남어로 한 그릇 주문하기",
+        "body": "수제비는 “Cho mình một tô mì jjambbong sujebi ạ”, 순두부는 “Cho mình một tô mì jjambbong đậu hũ non ạ”라고 말하거나 화면을 보여주세요."
+      }
+    ],
+    "cta": "배달 문의를 할 때도 메뉴에 적힌 이름을 그대로 보내면 편해요.",
+    "relatedLinks": [
+      {
+        "label": "메뉴 보기",
+        "href": "/ko/menu"
+      },
+      {
+        "label": "예약·배달 문의",
+        "href": "/ko/korean-food-delivery-ho-chi-minh"
+      }
+    ]
+  },
+  {
+    "locale": "en",
+    "slug": "sujebi-vs-soft-tofu-jjambbong",
+    "alternateGroup": "choose-sujebi-or-soft-tofu-by-texture",
+    "date": "2026-12-31",
+    "title": "Sujebi or soft tofu jjambbong? Choosing a bowl in District 1",
+    "description": "Compare chewy hand-torn dough with delicate soft tofu at DOYA and learn how to order either spicy soup in Vietnamese.",
+    "eyebrow": "Choosing a bowl",
+    "readTime": "1 min",
+    "image": "/images/menu/doya-sujebi-jjambbong.jpg",
+    "imageAlt": "A bowl of sujebi jjambbong at DOYA in District 1",
+    "keywords": [
+      "sujebi jjambbong",
+      "soft tofu jjambbong",
+      "Korean soup District 1"
+    ],
+    "intro": "Both bowls have spicy red broth. The easiest way to choose is to picture your first spoonful.",
+    "sections": [
+      {
+        "heading": "For a chewy bite",
+        "body": "Order Sujebi Jjambbong. Sujebi means pieces of dough torn by hand. Scoop up a piece with a little broth and some vegetables to taste the contrast."
+      },
+      {
+        "heading": "For a softer spoonful",
+        "body": "Soft Tofu Jjambbong brings together delicate tofu, seafood and vegetables. Slide your spoon underneath the tofu to keep it intact. Soft describes the texture, not the heat."
+      },
+      {
+        "heading": "How to ask for one bowl",
+        "body": "For sujebi, say “Cho mình một tô mì jjambbong sujebi ạ”. For soft tofu, say “Cho mình một tô mì jjambbong đậu hũ non ạ”."
+      }
+    ],
+    "cta": "Use the name on the menu when messaging the restaurant for delivery.",
+    "relatedLinks": [
+      {
+        "label": "View menu",
+        "href": "/en/menu"
+      },
+      {
+        "label": "Reservations and delivery",
+        "href": "/en/korean-food-delivery-ho-chi-minh"
+      }
+    ]
+  },
+  {
+    "locale": "zh",
+    "slug": "sujebi-vs-soft-tofu-jjambbong",
+    "alternateGroup": "choose-sujebi-or-soft-tofu-by-texture",
+    "date": "2026-12-31",
+    "title": "手撕面片还是嫩豆腐？胡志明市第一郡的两款韩式辣汤面",
+    "description": "在多雅，手撕面片有嚼劲，嫩豆腐入口柔滑。看看两款辣汤面的区别，学一句越南语点餐。",
+    "eyebrow": "点餐指南",
+    "readTime": "1分钟",
+    "image": "/images/menu/doya-sujebi-jjambbong.jpg",
+    "imageAlt": "多雅第一郡店的手撕面片辣汤面",
+    "keywords": [
+      "手撕面片",
+      "嫩豆腐辣汤面",
+      "胡志明市韩式辣汤面"
+    ],
+    "intro": "两款都是香辣红汤。先想想，第一勺汤里你更想吃到什么？",
+    "sections": [
+      {
+        "heading": "喜欢有嚼劲的面片",
+        "body": "选菜单上的「手撕面片 Jjambbong」。Sujebi 是用手撕成小片的面团，舀一片配上蔬菜和汤，慢慢嚼出面片的弹性。"
+      },
+      {
+        "heading": "喜欢柔滑的豆腐",
+        "body": "「嫩豆腐 Jjambbong」配有海鲜和蔬菜。用勺子从底下托起嫩豆腐，就不容易碎。豆腐口感柔软，汤底仍然是辣的。"
+      },
+      {
+        "heading": "用越南语点一碗",
+        "body": "点手撕面片可以说“Cho mình một tô mì jjambbong sujebi ạ”。点嫩豆腐可以说“Cho mình một tô mì jjambbong đậu hũ non ạ”。"
+      }
+    ],
+    "cta": "咨询外送时，也可以直接发送菜单上的菜名。",
+    "relatedLinks": [
+      {
+        "label": "查看菜单",
+        "href": "/zh/menu"
+      },
+      {
+        "label": "订位与外送",
+        "href": "/zh/korean-food-delivery-ho-chi-minh"
+      }
+    ]
+  },
+  {
+    "locale": "ja",
+    "slug": "sujebi-vs-soft-tofu-jjambbong",
+    "alternateGroup": "choose-sujebi-or-soft-tofu-by-texture",
+    "date": "2026-12-31",
+    "title": "すいとんとスンドゥブ、ホーチミン1区で選ぶ2つのチャンポン",
+    "description": "もちもちのすいとんと、口当たりのやさしいスンドゥブ。DOYAの辛いチャンポン2品の違いと、ベトナム語での注文方法をご紹介します。",
+    "eyebrow": "チャンポンの選び方",
+    "readTime": "1分",
+    "image": "/images/menu/doya-sujebi-jjambbong.jpg",
+    "imageAlt": "DOYAホーチミン1区店のすいとんチャンポン",
+    "keywords": [
+      "すいとんチャンポン",
+      "スンドゥブチャンポン",
+      "ホーチミン韓国中華"
+    ],
+    "intro": "どちらも赤い辛口のスープです。最初のひとさじに何をのせたいかで選んでみてください。",
+    "sections": [
+      {
+        "heading": "もちもち感を楽しむなら",
+        "body": "すいとんチャンポンがおすすめです。韓国語の「スジェビ」は手でちぎった生地のこと。野菜と一緒にすくうと、食感の違いを楽しめます。"
+      },
+      {
+        "heading": "なめらかな口当たりが好みなら",
+        "body": "スンドゥブチャンポンには柔らかい豆腐と魚介、野菜が入っています。豆腐は下からそっとすくうと崩れにくくなります。豆腐は柔らかくても、スープは辛口です。"
+      },
+      {
+        "heading": "ベトナム語で一杯頼むには",
+        "body": "すいとんなら「Cho mình một tô mì jjambbong sujebi ạ」、スンドゥブなら「Cho mình một tô mì jjambbong đậu hũ non ạ」と伝えてください。"
+      }
+    ],
+    "cta": "配達を問い合わせるときは、メニューの料理名をそのまま送ると便利です。",
+    "relatedLinks": [
+      {
+        "label": "メニューを見る",
+        "href": "/ja/menu"
+      },
+      {
+        "label": "予約・配達の問い合わせ",
+        "href": "/ja/korean-food-delivery-ho-chi-minh"
+      }
+    ]
   }
 ]
