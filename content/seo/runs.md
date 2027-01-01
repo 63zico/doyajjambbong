@@ -183,3 +183,7 @@
 - 목요일 1주제, 12월 25~31일 간짜장 포함 2주제. 142개 글과 메뉴·대표 짬뽕 안내 대조. 탕수육/깐풍기 5개 언어 이미 완료. data/menu.ts, data/menu-localization.ts와 공개 메뉴에서 두 메뉴의 이름과 매운맛 표시를 확인하고 식감 비교 및 베트남어 주문 문구를 5개 언어로 발행.
 - 검사 147개, 테스트·린트·빌드 통과. 직전 https://b31174f6.doya-jjambbong-website.pages.dev → https://db195496.doya-jjambbong-website.pages.dev . 최초 반영 중 404 및 목록 불일치 후 재배포 없이 재확인. https://doyajjambbong.com/ko/blog/sujebi-vs-soft-tofu-jjambbong 등 5개 글 자기 canonical, 상호 hreflang, vi x-default, 목록·사이트맵·메뉴·주문 링크와 JPEG·WebP 확인. 기존 운영 리디자인은 로컬 미커밋 상태로 유지하고 이번 커밋은 SEO 3개 파일로 한정.
 - 검색 문구 /zh/signature-jjambbong(지난주 수집), /vi/best-champong-district-1-ho-chi-minh(2주 전)에 03:30 잔존. /ko(오늘), /en/visit-guide(어제)는 현행 시간표. 해당 실페이지·한영 FAQ 및 Restaurant 구조화 데이터는 lib/site.ts와 일치. 구글 색인 및 순위 미확인.
+
+## 2027-01-01 — 정기 점검
+- 12월 26일~1월 1일 간짜장과 수제비·순두부 비교 2주제로 한도 도달. 신규 발행·재배포 없음. 147개 글 검사, 테스트, 린트 및 빌드 통과. 최근 두 주제 10개 공개 글의 자기 canonical, 상호 hreflang, x-default, 블로그·사이트맵 수록, 내부 링크와 WebP 확인. 5개 언어 메뉴·위치 확인.
+- 2주 전 수집된 /zh/signature-jjambbong 및 /vi/mi-tuong-den-quan-1-gan-bui-vien 검색 문구에 03:30 잔존. 당일 수집된 /ko, /en 및 양 언어 방문 가이드는 현행 시간표. 해당 공개 페이지와 한영 FAQ에서 과거 시간 미검출, 구조화 데이터는 lib/site.ts와 일치. 구글 재색인·순위 미확인.
