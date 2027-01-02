@@ -187,3 +187,7 @@
 ## 2027-01-01 — 정기 점검
 - 12월 26일~1월 1일 간짜장과 수제비·순두부 비교 2주제로 한도 도달. 신규 발행·재배포 없음. 147개 글 검사, 테스트, 린트 및 빌드 통과. 최근 두 주제 10개 공개 글의 자기 canonical, 상호 hreflang, x-default, 블로그·사이트맵 수록, 내부 링크와 WebP 확인. 5개 언어 메뉴·위치 확인.
 - 2주 전 수집된 /zh/signature-jjambbong 및 /vi/mi-tuong-den-quan-1-gan-bui-vien 검색 문구에 03:30 잔존. 당일 수집된 /ko, /en 및 양 언어 방문 가이드는 현행 시간표. 해당 공개 페이지와 한영 FAQ에서 과거 시간 미검출, 구조화 데이터는 lib/site.ts와 일치. 구글 재색인·순위 미확인.
+
+## 2027-01-02 — 정기 점검
+- 12월 27일~1월 2일 간짜장과 수제비·순두부 비교로 2주제 한도 도달. 새 근거가 없어 발행·재배포 생략. 기존 https://db195496.doya-jjambbong-website.pages.dev 유지.
+- publish.cjs 검사·빌드 통과. https://doyajjambbong.com/ko/blog/sujebi-vs-soft-tofu-jjambbong 등 최근 10개 글의 자기 canonical, 상호 hreflang, vi x-default, 블로그·사이트맵 수록, 내부 링크와 JPEG 원본 확인. 5개 언어 위치 페이지의 21:30·10:30 및 한국어 메뉴명 확인. 검색 문구 갱신·색인·순위 미확인.
